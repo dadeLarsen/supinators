@@ -1,0 +1,20 @@
+{
+  "name": "supinators-backend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lambda scoring engine and GET /outliers handler for Supinators",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev:api": "node src/dev-server.ts",
+    "test": "LOG_LEVEL=error node --test test/*.test.ts",
+    "test:watch": "LOG_LEVEL=error node --test --watch test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "~7.0.2"
+  }
+}

@@ -1,0 +1,7814 @@
+[
+  {
+    "pitcherName": "Nance, Tommy",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 15,
+      "inducedVertBreak": 11.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 16.8513,
+    "mlAnomalyScore": 0.5335
+  },
+  {
+    "pitcherName": "Hughes, Gabriel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": -1.2,
+      "inducedVertBreak": 10.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 15.3432,
+    "mlAnomalyScore": 0.4707
+  },
+  {
+    "pitcherName": "Muñoz, Rolddy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 13.68,
+      "inducedVertBreak": 7.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 14.2378,
+    "mlAnomalyScore": 0.5459
+  },
+  {
+    "pitcherName": "Festa, Matt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": -0.84,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 14.2329,
+    "mlAnomalyScore": 0.4762
+  },
+  {
+    "pitcherName": "Aguiar, Julian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 15,
+      "inducedVertBreak": 9.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 12.6671,
+    "mlAnomalyScore": 0.4778
+  },
+  {
+    "pitcherName": "Kent, Zak",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -1.08,
+      "inducedVertBreak": 12.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 12.3791,
+    "mlAnomalyScore": 0.5349
+  },
+  {
+    "pitcherName": "Chivilli, Angel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 15.6,
+      "inducedVertBreak": 10.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 12.3459,
+    "mlAnomalyScore": 0.4579
+  },
+  {
+    "pitcherName": "Bradish, Kyle",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -1.8,
+      "inducedVertBreak": 13.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 12.2581,
+    "mlAnomalyScore": 0.5057
+  },
+  {
+    "pitcherName": "Edwards Jr., Carl",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -2.76,
+      "inducedVertBreak": 18.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 11.9936,
+    "mlAnomalyScore": 0.4068
+  },
+  {
+    "pitcherName": "Gray, Sonny",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -0.72,
+      "inducedVertBreak": 11.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 11.7865,
+    "mlAnomalyScore": 0.4338
+  },
+  {
+    "pitcherName": "Hoffman, Nolan",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 17.64,
+      "inducedVertBreak": 5.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 11.7353,
+    "mlAnomalyScore": 0.6936
+  },
+  {
+    "pitcherName": "Mey, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.52,
+      "inducedVertBreak": 9.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 11.4481,
+    "mlAnomalyScore": 0.502
+  },
+  {
+    "pitcherName": "Way, Beck",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.04,
+      "inducedVertBreak": 9.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 11.1257,
+    "mlAnomalyScore": 0.4196
+  },
+  {
+    "pitcherName": "Ramos, Wilkin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.28,
+      "inducedVertBreak": 10.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 10.8766,
+    "mlAnomalyScore": 0.4109
+  },
+  {
+    "pitcherName": "Pallante, Andre",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 0.96,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 10.7207,
+    "mlAnomalyScore": 0.5228
+  },
+  {
+    "pitcherName": "Alexander, Jason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 15.36,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 10.5872,
+    "mlAnomalyScore": 0.4027
+  },
+  {
+    "pitcherName": "De los Santos, Yerry",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.76,
+      "inducedVertBreak": 11.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 10.1288,
+    "mlAnomalyScore": 0.4123
+  },
+  {
+    "pitcherName": "Bird, Jake",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 10.0974,
+    "mlAnomalyScore": 0.3391
+  },
+  {
+    "pitcherName": "Davila, Nick",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.4,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 10.0029,
+    "mlAnomalyScore": 0.367
+  },
+  {
+    "pitcherName": "Dobbins, Hunter",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -0.24,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 9.9978,
+    "mlAnomalyScore": 0.4493
+  },
+  {
+    "pitcherName": "Strowd, Kade",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -0.24,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 9.7975,
+    "mlAnomalyScore": 0.4338
+  },
+  {
+    "pitcherName": "McCambley, Zach",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 1.92,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 9.6238,
+    "mlAnomalyScore": 0.3551
+  },
+  {
+    "pitcherName": "Taylor, Troy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 15.36,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 9.5667,
+    "mlAnomalyScore": 0.3375
+  },
+  {
+    "pitcherName": "Oviedo, Johan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 9.5051,
+    "mlAnomalyScore": 0.3314
+  },
+  {
+    "pitcherName": "Lee, Chase",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 6.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 9.2729,
+    "mlAnomalyScore": 0.6343
+  },
+  {
+    "pitcherName": "Winquest, Cade",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 0.36,
+      "inducedVertBreak": 12.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 9.2114,
+    "mlAnomalyScore": 0.4065
+  },
+  {
+    "pitcherName": "Barlow, Scott",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.84,
+      "inducedVertBreak": 11.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 9.1962,
+    "mlAnomalyScore": 0.3414
+  },
+  {
+    "pitcherName": "Rashi, Taylor",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": -1.8,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 9.1547,
+    "mlAnomalyScore": 0.5743
+  },
+  {
+    "pitcherName": "Sinclair, Jack",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 15.48,
+      "inducedVertBreak": 9.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 9.1531,
+    "mlAnomalyScore": 0.5389
+  },
+  {
+    "pitcherName": "Lord, Brad",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 15.84,
+      "inducedVertBreak": 10.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 9.0782,
+    "mlAnomalyScore": 0.5393
+  },
+  {
+    "pitcherName": "Williams, Trevor",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 9.0628,
+    "mlAnomalyScore": 0.4093
+  },
+  {
+    "pitcherName": "Santos, Gregory",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 8.8741,
+    "mlAnomalyScore": 0.3713
+  },
+  {
+    "pitcherName": "Petty, Chase",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.64,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 8.8108,
+    "mlAnomalyScore": 0.3384
+  },
+  {
+    "pitcherName": "Wilcox, Cole",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 13.56,
+      "inducedVertBreak": 11.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 8.7466,
+    "mlAnomalyScore": 0.3343
+  },
+  {
+    "pitcherName": "Yoho, Craig",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 15.96,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 8.6651,
+    "mlAnomalyScore": 0.5016
+  },
+  {
+    "pitcherName": "Horton, Cade",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": -1.08,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 8.5949,
+    "mlAnomalyScore": 0.2994
+  },
+  {
+    "pitcherName": "Roycroft, Chris",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 9.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 8.2967,
+    "mlAnomalyScore": 0.3815
+  },
+  {
+    "pitcherName": "Garcia, Rico",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 8.1173,
+    "mlAnomalyScore": 0.266
+  },
+  {
+    "pitcherName": "Walker, Ryan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 7.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 8.0854,
+    "mlAnomalyScore": 0.4775
+  },
+  {
+    "pitcherName": "Garcia, Julian",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": -1.8,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 7.9788,
+    "mlAnomalyScore": 0.3517
+  },
+  {
+    "pitcherName": "Jacob, Alek",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 15.12,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 7.9686,
+    "mlAnomalyScore": 0.5492
+  },
+  {
+    "pitcherName": "Marinaccio, Ron",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 14.16,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.9499,
+    "mlAnomalyScore": 0.2858
+  },
+  {
+    "pitcherName": "Keller, Brad",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 0.24,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 7.8907,
+    "mlAnomalyScore": 0.3861
+  },
+  {
+    "pitcherName": "Martin, Corbin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 1.8,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.7001,
+    "mlAnomalyScore": 0.1942
+  },
+  {
+    "pitcherName": "Thompson, Ryan",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 10.32,
+      "inducedVertBreak": 5.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 7.6827,
+    "mlAnomalyScore": 0.6562
+  },
+  {
+    "pitcherName": "Avila, Luinder",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 0.72,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 7.4622,
+    "mlAnomalyScore": 0.3948
+  },
+  {
+    "pitcherName": "Kempner, William",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 16.44,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 7.3686,
+    "mlAnomalyScore": 0.5299
+  },
+  {
+    "pitcherName": "Houck, Tanner",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.76,
+      "inducedVertBreak": 9.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.2506,
+    "mlAnomalyScore": 0.2816
+  },
+  {
+    "pitcherName": "Hoffman, Jeff",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 13.8,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.2492,
+    "mlAnomalyScore": 0.2689
+  },
+  {
+    "pitcherName": "McDonald, Trevor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 9.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.1939,
+    "mlAnomalyScore": 0.2382
+  },
+  {
+    "pitcherName": "Mejia, Juan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 10.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.1044,
+    "mlAnomalyScore": 0.2871
+  },
+  {
+    "pitcherName": "Kittredge, Andrew",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.04,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.0471,
+    "mlAnomalyScore": 0.1256
+  },
+  {
+    "pitcherName": "Murdock, Noah",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 9.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 7.0325,
+    "mlAnomalyScore": 0.2501
+  },
+  {
+    "pitcherName": "Frasso, Nick",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 6.9605,
+    "mlAnomalyScore": 0.2169
+  },
+  {
+    "pitcherName": "Stratton, Hunter",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.52,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.9517,
+    "mlAnomalyScore": 0.202
+  },
+  {
+    "pitcherName": "Santa, Alimber",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 9.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.9447,
+    "mlAnomalyScore": 0.239
+  },
+  {
+    "pitcherName": "Davitt, Duncan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 6.9159,
+    "mlAnomalyScore": 0.2619
+  },
+  {
+    "pitcherName": "Hanifee, Brenan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 10.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.8667,
+    "mlAnomalyScore": 0.237
+  },
+  {
+    "pitcherName": "Brooks, Aaron",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 10.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.8365,
+    "mlAnomalyScore": 0.2518
+  },
+  {
+    "pitcherName": "Fedde, Erick",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 10.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.8104,
+    "mlAnomalyScore": 0.2551
+  },
+  {
+    "pitcherName": "Verlander, Justin",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 6.7924,
+    "mlAnomalyScore": 0.186
+  },
+  {
+    "pitcherName": "Acton, Garrett",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 19.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.7714,
+    "mlAnomalyScore": 0.1442
+  },
+  {
+    "pitcherName": "Burkhalter, Blake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.88,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.6645,
+    "mlAnomalyScore": 0.1242
+  },
+  {
+    "pitcherName": "Curvelo, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 13.68,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.6466,
+    "mlAnomalyScore": 0.2121
+  },
+  {
+    "pitcherName": "Gil, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.88,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.5492,
+    "mlAnomalyScore": 0.1234
+  },
+  {
+    "pitcherName": "Barnett, Mason",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 1.08,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 6.4991,
+    "mlAnomalyScore": 0.372
+  },
+  {
+    "pitcherName": "Yean, Eddy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 10.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.484,
+    "mlAnomalyScore": 0.2759
+  },
+  {
+    "pitcherName": "Heuer, Codi",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 13.2,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.4296,
+    "mlAnomalyScore": 0.2197
+  },
+  {
+    "pitcherName": "Uribe, Abner",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 10.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.4061,
+    "mlAnomalyScore": 0.228
+  },
+  {
+    "pitcherName": "Fulmer, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 2.64,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.3418,
+    "mlAnomalyScore": 0.1225
+  },
+  {
+    "pitcherName": "Dobnak, Randy",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12,
+      "inducedVertBreak": 8.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 6.3317,
+    "mlAnomalyScore": 0.3991
+  },
+  {
+    "pitcherName": "Herget, Kevin",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.92,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 6.3136,
+    "mlAnomalyScore": 0.1717
+  },
+  {
+    "pitcherName": "Ginn, J.T.",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 11.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.2233,
+    "mlAnomalyScore": 0.2297
+  },
+  {
+    "pitcherName": "Cruz, Yovanny",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.84,
+      "inducedVertBreak": 12.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.2031,
+    "mlAnomalyScore": 0.2219
+  },
+  {
+    "pitcherName": "Urquidy, José",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.32,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 6.1123,
+    "mlAnomalyScore": 0.2091
+  },
+  {
+    "pitcherName": "Burke, Sean",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 6.088,
+    "mlAnomalyScore": 0.1252
+  },
+  {
+    "pitcherName": "Mills, Wyatt",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 6.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 6.0791,
+    "mlAnomalyScore": 0.6326
+  },
+  {
+    "pitcherName": "Duran, Jhoan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.84,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.9396,
+    "mlAnomalyScore": 0.224
+  },
+  {
+    "pitcherName": "Morgan, Eli",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.32,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 5.9205,
+    "mlAnomalyScore": 0.1957
+  },
+  {
+    "pitcherName": "Pérez, Eury",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.8884,
+    "mlAnomalyScore": 0.3004
+  },
+  {
+    "pitcherName": "Zeferjahn, Ryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.8473,
+    "mlAnomalyScore": 0.1166
+  },
+  {
+    "pitcherName": "Blubaugh, AJ",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 17.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 5.8293,
+    "mlAnomalyScore": 0.1304
+  },
+  {
+    "pitcherName": "Peoples, Ben",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 0.84,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 5.8193,
+    "mlAnomalyScore": 0.2322
+  },
+  {
+    "pitcherName": "Feltner, Ryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.84,
+      "inducedVertBreak": 12.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.7789,
+    "mlAnomalyScore": 0.1915
+  },
+  {
+    "pitcherName": "Spiers, Carson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.24,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.7497,
+    "mlAnomalyScore": 0.148
+  },
+  {
+    "pitcherName": "Legumina, Casey",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 14.52,
+      "inducedVertBreak": 13.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 5.706,
+    "mlAnomalyScore": 0.4253
+  },
+  {
+    "pitcherName": "Kinley, Tyler",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.6743,
+    "mlAnomalyScore": 0.0928
+  },
+  {
+    "pitcherName": "Roupp, Landen",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 10.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.6642,
+    "mlAnomalyScore": 0.1963
+  },
+  {
+    "pitcherName": "Roxby, Braxton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 12.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.6562,
+    "mlAnomalyScore": 0.2227
+  },
+  {
+    "pitcherName": "Carrasco, Carlos",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.72,
+      "inducedVertBreak": 13.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.6406,
+    "mlAnomalyScore": 0.1695
+  },
+  {
+    "pitcherName": "Skenes, Paul",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.6,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.6362,
+    "mlAnomalyScore": 0.1844
+  },
+  {
+    "pitcherName": "Aleman, Franco",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 14.52,
+      "inducedVertBreak": 12.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 5.5728,
+    "mlAnomalyScore": 0.3948
+  },
+  {
+    "pitcherName": "Raya, Marco",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.5635,
+    "mlAnomalyScore": 0.1453
+  },
+  {
+    "pitcherName": "Alcantara, Sandy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.6,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.4403,
+    "mlAnomalyScore": 0.1761
+  },
+  {
+    "pitcherName": "Woodruff, Brandon",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.56,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.2749,
+    "mlAnomalyScore": 0.0919
+  },
+  {
+    "pitcherName": "Webb, Logan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 9.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 5.2654,
+    "mlAnomalyScore": 0.2493
+  },
+  {
+    "pitcherName": "Márquez, Germán",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.72,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.2632,
+    "mlAnomalyScore": 0.1752
+  },
+  {
+    "pitcherName": "Yates, Kirby",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 14.4,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 5.2537,
+    "mlAnomalyScore": 0.3575
+  },
+  {
+    "pitcherName": "Vanasco, Ricky",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.48,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.2409,
+    "mlAnomalyScore": 0.237
+  },
+  {
+    "pitcherName": "Junis, Jakob",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 12.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.2365,
+    "mlAnomalyScore": 0.185
+  },
+  {
+    "pitcherName": "Díaz, Yilber",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.2,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 5.1558,
+    "mlAnomalyScore": 0.1044
+  },
+  {
+    "pitcherName": "Olds, Wyatt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.76,
+      "inducedVertBreak": 17.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.1469,
+    "mlAnomalyScore": 0.2461
+  },
+  {
+    "pitcherName": "Castellano, Eiberson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 11.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.1088,
+    "mlAnomalyScore": 0.181
+  },
+  {
+    "pitcherName": "Nunez, Anthony",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.84,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.0924,
+    "mlAnomalyScore": 0.0801
+  },
+  {
+    "pitcherName": "Holmes, Clay",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.28,
+      "inducedVertBreak": 10.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.0333,
+    "mlAnomalyScore": 0.1667
+  },
+  {
+    "pitcherName": "Morris, Kade",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.48,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.0129,
+    "mlAnomalyScore": 0.1388
+  },
+  {
+    "pitcherName": "Javier, Cristian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.92,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 5.0109,
+    "mlAnomalyScore": 0.1385
+  },
+  {
+    "pitcherName": "Hernández, Jonathan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.12,
+      "inducedVertBreak": 12.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.9479,
+    "mlAnomalyScore": 0.1301
+  },
+  {
+    "pitcherName": "Black, Mason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.48,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.9261,
+    "mlAnomalyScore": 0.1343
+  },
+  {
+    "pitcherName": "Taillon, Jameson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.9167,
+    "mlAnomalyScore": 0.0881
+  },
+  {
+    "pitcherName": "Brown, Hunter",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 8.04,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.9044,
+    "mlAnomalyScore": 0.1201
+  },
+  {
+    "pitcherName": "Klassen, George",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.24,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.8925,
+    "mlAnomalyScore": 0.1975
+  },
+  {
+    "pitcherName": "Glasnow, Tyler",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 0.6,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.8885,
+    "mlAnomalyScore": 0.2783
+  },
+  {
+    "pitcherName": "Fairbanks, Pete",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 1.68,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.8194,
+    "mlAnomalyScore": 0.1776
+  },
+  {
+    "pitcherName": "Halvorsen, Seth",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.7967,
+    "mlAnomalyScore": 0.1469
+  },
+  {
+    "pitcherName": "Varland, Gus",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.7952,
+    "mlAnomalyScore": 0.1534
+  },
+  {
+    "pitcherName": "Richards, Trevor",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 19.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.792,
+    "mlAnomalyScore": 0.2387
+  },
+  {
+    "pitcherName": "France, J.P.",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 3.96,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.7816,
+    "mlAnomalyScore": 0.1126
+  },
+  {
+    "pitcherName": "Slaten, Justin",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 1.56,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.767,
+    "mlAnomalyScore": 0.1934
+  },
+  {
+    "pitcherName": "Grove, Michael",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 1.56,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.7648,
+    "mlAnomalyScore": 0.1983
+  },
+  {
+    "pitcherName": "Tur, Yunior",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 1.32,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.7642,
+    "mlAnomalyScore": 0.3144
+  },
+  {
+    "pitcherName": "Mahle, Tyler",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.28,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.7578,
+    "mlAnomalyScore": 0.2045
+  },
+  {
+    "pitcherName": "Buttó, José",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.7525,
+    "mlAnomalyScore": 0.0741
+  },
+  {
+    "pitcherName": "Murphy, Owen",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.7513,
+    "mlAnomalyScore": 0.1184
+  },
+  {
+    "pitcherName": "Hanner, Bradley",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 4.7005,
+    "mlAnomalyScore": 0.1451
+  },
+  {
+    "pitcherName": "Sasaki, Roki",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.72,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.6566,
+    "mlAnomalyScore": 0.0984
+  },
+  {
+    "pitcherName": "Bieber, Shane",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.16,
+      "inducedVertBreak": 17.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.6541,
+    "mlAnomalyScore": 0.1818
+  },
+  {
+    "pitcherName": "Mize, Casey",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.6311,
+    "mlAnomalyScore": 0.1041
+  },
+  {
+    "pitcherName": "Pallette, Peyton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.623,
+    "mlAnomalyScore": 0.1484
+  },
+  {
+    "pitcherName": "Scholtens, Jesse",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.04,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.6094,
+    "mlAnomalyScore": 0.0892
+  },
+  {
+    "pitcherName": "Payamps, Joel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.6093,
+    "mlAnomalyScore": 0.1617
+  },
+  {
+    "pitcherName": "Kriske, Brooks",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.6016,
+    "mlAnomalyScore": 0.1134
+  },
+  {
+    "pitcherName": "Bender, Anthony",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 12.12,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.5901,
+    "mlAnomalyScore": 0.1213
+  },
+  {
+    "pitcherName": "Bolton, Cody",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.2,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.5826,
+    "mlAnomalyScore": 0.1257
+  },
+  {
+    "pitcherName": "Estrada, Jeremiah",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 1.2,
+      "inducedVertBreak": 19.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.5807,
+    "mlAnomalyScore": 0.5437
+  },
+  {
+    "pitcherName": "Seelinger, Matt",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 1.92,
+      "inducedVertBreak": 20.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.5762,
+    "mlAnomalyScore": 0.4076
+  },
+  {
+    "pitcherName": "Laweryson, Cody",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 13.92,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 4.5688,
+    "mlAnomalyScore": 0.258
+  },
+  {
+    "pitcherName": "Sulser, Cole",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.5565,
+    "mlAnomalyScore": 0.1218
+  },
+  {
+    "pitcherName": "Perales, Luis",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.5082,
+    "mlAnomalyScore": 0.0938
+  },
+  {
+    "pitcherName": "Kuhnel, Joel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.4964,
+    "mlAnomalyScore": 0.1414
+  },
+  {
+    "pitcherName": "Mattson, Isaac",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.4942,
+    "mlAnomalyScore": 0.1043
+  },
+  {
+    "pitcherName": "Smith, Burch",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.04,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.4884,
+    "mlAnomalyScore": 0.1204
+  },
+  {
+    "pitcherName": "Henderson, Logan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.4843,
+    "mlAnomalyScore": 0.192
+  },
+  {
+    "pitcherName": "Svanson, Matt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 11.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.4682,
+    "mlAnomalyScore": 0.1627
+  },
+  {
+    "pitcherName": "Brito, Jhony",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.4423,
+    "mlAnomalyScore": 0.1734
+  },
+  {
+    "pitcherName": "Bachman, Sam",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.43,
+    "mlAnomalyScore": 0.1201
+  },
+  {
+    "pitcherName": "VanWey, Logan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 4.4271,
+    "mlAnomalyScore": 0.1405
+  },
+  {
+    "pitcherName": "Kilian, Caleb",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 1.8,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.4236,
+    "mlAnomalyScore": 0.1436
+  },
+  {
+    "pitcherName": "Criswell, Jeff",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.4224,
+    "mlAnomalyScore": 0.1176
+  },
+  {
+    "pitcherName": "Anderson, Shaun",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 2.16,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.4175,
+    "mlAnomalyScore": 0.1812
+  },
+  {
+    "pitcherName": "Johnson, Ty",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.32,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.412,
+    "mlAnomalyScore": 0.2755
+  },
+  {
+    "pitcherName": "Civale, Aaron",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.3839,
+    "mlAnomalyScore": 0.0922
+  },
+  {
+    "pitcherName": "Thompson, Keegan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.3645,
+    "mlAnomalyScore": 0.1339
+  },
+  {
+    "pitcherName": "Mears, Nick",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 18.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.3494,
+    "mlAnomalyScore": 0.1834
+  },
+  {
+    "pitcherName": "Quantrill, Cal",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.3467,
+    "mlAnomalyScore": 0.0736
+  },
+  {
+    "pitcherName": "Woodford, Jake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.3376,
+    "mlAnomalyScore": 0.1986
+  },
+  {
+    "pitcherName": "Burgos, Juan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 11.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.305,
+    "mlAnomalyScore": 0.1602
+  },
+  {
+    "pitcherName": "Cabrera, Edward",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.2993,
+    "mlAnomalyScore": 0.1118
+  },
+  {
+    "pitcherName": "Eovaldi, Nathan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.2923,
+    "mlAnomalyScore": 0.11
+  },
+  {
+    "pitcherName": "Leahy, Kyle",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.2686,
+    "mlAnomalyScore": 0.1176
+  },
+  {
+    "pitcherName": "Gray, Peyton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.52,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.2673,
+    "mlAnomalyScore": 0.1405
+  },
+  {
+    "pitcherName": "Gonzalez, Domingo",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 13.68,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 4.2504,
+    "mlAnomalyScore": 0.3361
+  },
+  {
+    "pitcherName": "Johnson, Ryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.56,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.2485,
+    "mlAnomalyScore": 0.1382
+  },
+  {
+    "pitcherName": "Heasley, Jonathan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.2443,
+    "mlAnomalyScore": 0.1377
+  },
+  {
+    "pitcherName": "Petersen, Michael",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 19.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 4.2315,
+    "mlAnomalyScore": 0.2258
+  },
+  {
+    "pitcherName": "Castro, Kervin",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 0.96,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 4.196,
+    "mlAnomalyScore": 0.3751
+  },
+  {
+    "pitcherName": "Adams, Mason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 11.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.1526,
+    "mlAnomalyScore": 0.1422
+  },
+  {
+    "pitcherName": "Juenger, Hayden",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.64,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.1257,
+    "mlAnomalyScore": 0.1314
+  },
+  {
+    "pitcherName": "Kahnle, Tommy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.1222,
+    "mlAnomalyScore": 0.0591
+  },
+  {
+    "pitcherName": "Bello, Brayan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.1186,
+    "mlAnomalyScore": 0.1527
+  },
+  {
+    "pitcherName": "Ryan, River",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0916,
+    "mlAnomalyScore": 0.0727
+  },
+  {
+    "pitcherName": "Young, Brandon",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0813,
+    "mlAnomalyScore": 0.072
+  },
+  {
+    "pitcherName": "Santana, Dennis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.88,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0732,
+    "mlAnomalyScore": 0.1193
+  },
+  {
+    "pitcherName": "McDermott, Chayce",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.069,
+    "mlAnomalyScore": 0.0713
+  },
+  {
+    "pitcherName": "Rocker, Kumar",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 12.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0491,
+    "mlAnomalyScore": 0.1251
+  },
+  {
+    "pitcherName": "Rincon, Hancel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0167,
+    "mlAnomalyScore": 0.1367
+  },
+  {
+    "pitcherName": "Sheehan, Emmet",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 18.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 4.0022,
+    "mlAnomalyScore": 0.1506
+  },
+  {
+    "pitcherName": "Bachar, Lake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.9921,
+    "mlAnomalyScore": 0.1011
+  },
+  {
+    "pitcherName": "Ponce, Cody",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 17.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.992,
+    "mlAnomalyScore": 0.1332
+  },
+  {
+    "pitcherName": "Hoppe, Alex",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.9544,
+    "mlAnomalyScore": 0.2308
+  },
+  {
+    "pitcherName": "Schlittler, Cam",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.9409,
+    "mlAnomalyScore": 0.0651
+  },
+  {
+    "pitcherName": "Paredes, Mike",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.921,
+    "mlAnomalyScore": 0.0981
+  },
+  {
+    "pitcherName": "Baumler, Carter",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 18.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.9147,
+    "mlAnomalyScore": 0.1038
+  },
+  {
+    "pitcherName": "Madden, Ty",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.8991,
+    "mlAnomalyScore": 0.0647
+  },
+  {
+    "pitcherName": "Imai, Tatsuya",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12.72,
+      "inducedVertBreak": 10.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.8984,
+    "mlAnomalyScore": 0.3189
+  },
+  {
+    "pitcherName": "Vodnik, Victor",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.4,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.8883,
+    "mlAnomalyScore": 0.1368
+  },
+  {
+    "pitcherName": "Cruz, Fernando",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.4,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.868,
+    "mlAnomalyScore": 0.0603
+  },
+  {
+    "pitcherName": "Bassitt, Chris",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 11.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.8592,
+    "mlAnomalyScore": 0.1357
+  },
+  {
+    "pitcherName": "Rodriguez, Grayson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.64,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.856,
+    "mlAnomalyScore": 0.1237
+  },
+  {
+    "pitcherName": "Klein, John",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.28,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.8283,
+    "mlAnomalyScore": 0.1204
+  },
+  {
+    "pitcherName": "Brubaker, JT",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.8,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.8244,
+    "mlAnomalyScore": 0.0851
+  },
+  {
+    "pitcherName": "Hamilton, Ian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.52,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.8243,
+    "mlAnomalyScore": 0.0965
+  },
+  {
+    "pitcherName": "Williams, Devin",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12.84,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.8227,
+    "mlAnomalyScore": 0.2374
+  },
+  {
+    "pitcherName": "Warren, Austin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.64,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.813,
+    "mlAnomalyScore": 0.1198
+  },
+  {
+    "pitcherName": "Painter, Andrew",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 2.16,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.8055,
+    "mlAnomalyScore": 0.1284
+  },
+  {
+    "pitcherName": "Orze, Eric",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.773,
+    "mlAnomalyScore": 0.1072
+  },
+  {
+    "pitcherName": "Adams, Blake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.04,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7624,
+    "mlAnomalyScore": 0.1137
+  },
+  {
+    "pitcherName": "Rainey, Tanner",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7595,
+    "mlAnomalyScore": 0.0771
+  },
+  {
+    "pitcherName": "Mlodzinski, Carmen",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7594,
+    "mlAnomalyScore": 0.1022
+  },
+  {
+    "pitcherName": "Ohtani, Shohei",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.04,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7509,
+    "mlAnomalyScore": 0.1333
+  },
+  {
+    "pitcherName": "Rodríguez, Manuel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7497,
+    "mlAnomalyScore": 0.0656
+  },
+  {
+    "pitcherName": "Casparius, Ben",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 2.76,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.7159,
+    "mlAnomalyScore": 0.157
+  },
+  {
+    "pitcherName": "McLean, Nolan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.52,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.7084,
+    "mlAnomalyScore": 0.0967
+  },
+  {
+    "pitcherName": "Sewald, Paul",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 3.6954,
+    "mlAnomalyScore": 0.2873
+  },
+  {
+    "pitcherName": "Winn, Cole",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.6799,
+    "mlAnomalyScore": 0.0622
+  },
+  {
+    "pitcherName": "Leasure, Jordan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.6,
+      "inducedVertBreak": 19.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.6745,
+    "mlAnomalyScore": 0.1741
+  },
+  {
+    "pitcherName": "Santillan, Tony",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.6663,
+    "mlAnomalyScore": 0.1117
+  },
+  {
+    "pitcherName": "Strider, Spencer",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.6524,
+    "mlAnomalyScore": 0.0702
+  },
+  {
+    "pitcherName": "Fernandez, Ryan",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 3.6513,
+    "mlAnomalyScore": 0.2278
+  },
+  {
+    "pitcherName": "Foley, Jason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.92,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.6457,
+    "mlAnomalyScore": 0.1078
+  },
+  {
+    "pitcherName": "Finnegan, Kyle",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.6132,
+    "mlAnomalyScore": 0.1441
+  },
+  {
+    "pitcherName": "Ullola, Miguel",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 19.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.5848,
+    "mlAnomalyScore": 0.2088
+  },
+  {
+    "pitcherName": "Suarez, Robert",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.5664,
+    "mlAnomalyScore": 0.0567
+  },
+  {
+    "pitcherName": "Anderson, Grant",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 11.28,
+      "inducedVertBreak": 12.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 3.5333,
+    "mlAnomalyScore": 0.3033
+  },
+  {
+    "pitcherName": "Kranick, Max",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.04,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.5274,
+    "mlAnomalyScore": 0.0648
+  },
+  {
+    "pitcherName": "Stanek, Ryne",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.5259,
+    "mlAnomalyScore": 0.0895
+  },
+  {
+    "pitcherName": "Mederos, Victor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 12.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.5189,
+    "mlAnomalyScore": 0.1086
+  },
+  {
+    "pitcherName": "Domínguez, Seranthony",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.28,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.5122,
+    "mlAnomalyScore": 0.1524
+  },
+  {
+    "pitcherName": "Voth, Austin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.504,
+    "mlAnomalyScore": 0.0652
+  },
+  {
+    "pitcherName": "Eflin, Zach",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 11.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.5026,
+    "mlAnomalyScore": 0.1158
+  },
+  {
+    "pitcherName": "Ryan, Joe",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 13.32,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.4826,
+    "mlAnomalyScore": 0.2255
+  },
+  {
+    "pitcherName": "Wesneski, Hayden",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.4815,
+    "mlAnomalyScore": 0.1378
+  },
+  {
+    "pitcherName": "Bivens, Spencer",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 11.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.4752,
+    "mlAnomalyScore": 0.107
+  },
+  {
+    "pitcherName": "Estrada, Lazaro",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 19.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.4513,
+    "mlAnomalyScore": 0.1713
+  },
+  {
+    "pitcherName": "Wantz, Andrew",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.4367,
+    "mlAnomalyScore": 0.0637
+  },
+  {
+    "pitcherName": "Hollowell, Gavin",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 11.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 3.4347,
+    "mlAnomalyScore": 0.3776
+  },
+  {
+    "pitcherName": "Nola, Aaron",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12.72,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.4317,
+    "mlAnomalyScore": 0.2412
+  },
+  {
+    "pitcherName": "Hagenman, Justin",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 13.08,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.4237,
+    "mlAnomalyScore": 0.2386
+  },
+  {
+    "pitcherName": "Bednar, David",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.76,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.422,
+    "mlAnomalyScore": 0.08
+  },
+  {
+    "pitcherName": "Kerkering, Orion",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.16,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3967,
+    "mlAnomalyScore": 0.0913
+  },
+  {
+    "pitcherName": "Cease, Dylan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.39,
+    "mlAnomalyScore": 0.1393
+  },
+  {
+    "pitcherName": "Fernández, Julian",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 2.64,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.3899,
+    "mlAnomalyScore": 0.143
+  },
+  {
+    "pitcherName": "Pagán, Emilio",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3877,
+    "mlAnomalyScore": 0.0795
+  },
+  {
+    "pitcherName": "Rodríguez, Elmer",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.387,
+    "mlAnomalyScore": 0.0825
+  },
+  {
+    "pitcherName": "Richardson, Lyon",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.28,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3813,
+    "mlAnomalyScore": 0.1054
+  },
+  {
+    "pitcherName": "Senzatela, Antonio",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3807,
+    "mlAnomalyScore": 0.1151
+  },
+  {
+    "pitcherName": "Bowlan, Jonathan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3759,
+    "mlAnomalyScore": 0.0742
+  },
+  {
+    "pitcherName": "Gausman, Kevin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3713,
+    "mlAnomalyScore": 0.0907
+  },
+  {
+    "pitcherName": "Wells, Tyler",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.24,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.3638,
+    "mlAnomalyScore": 0.1391
+  },
+  {
+    "pitcherName": "Bellozo, Valente",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3626,
+    "mlAnomalyScore": 0.0876
+  },
+  {
+    "pitcherName": "Chandler, Bubba",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.357,
+    "mlAnomalyScore": 0.0641
+  },
+  {
+    "pitcherName": "Devenski, Chris",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.8,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3542,
+    "mlAnomalyScore": 0.0952
+  },
+  {
+    "pitcherName": "Corniell, Jose",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.28,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3374,
+    "mlAnomalyScore": 0.0957
+  },
+  {
+    "pitcherName": "Martin, Davis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.4,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3356,
+    "mlAnomalyScore": 0.1123
+  },
+  {
+    "pitcherName": "Uberstine, Tyler",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.3112,
+    "mlAnomalyScore": 0.1804
+  },
+  {
+    "pitcherName": "Weiss, Ryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3096,
+    "mlAnomalyScore": 0.0609
+  },
+  {
+    "pitcherName": "Castaño, Blas",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 11.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.3052,
+    "mlAnomalyScore": 0.0976
+  },
+  {
+    "pitcherName": "Criswell, Cooper",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 9.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 3.3047,
+    "mlAnomalyScore": 0.3946
+  },
+  {
+    "pitcherName": "Henry, Cole",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 13.2,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.2925,
+    "mlAnomalyScore": 0.2289
+  },
+  {
+    "pitcherName": "Misiorowski, Jacob",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.16,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.2917,
+    "mlAnomalyScore": 0.1131
+  },
+  {
+    "pitcherName": "Hurt, Kyle",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.2756,
+    "mlAnomalyScore": 0.0491
+  },
+  {
+    "pitcherName": "Hopkins, Brody",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.2662,
+    "mlAnomalyScore": 0.1313
+  },
+  {
+    "pitcherName": "Strzelecki, Peter",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 3.26,
+    "mlAnomalyScore": 0.1359
+  },
+  {
+    "pitcherName": "Burns, Chase",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.36,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.2546,
+    "mlAnomalyScore": 0.1376
+  },
+  {
+    "pitcherName": "Cecconi, Slade",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.92,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.2546,
+    "mlAnomalyScore": 0.0895
+  },
+  {
+    "pitcherName": "Sands, Cole",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.16,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.2508,
+    "mlAnomalyScore": 0.1
+  },
+  {
+    "pitcherName": "Davis, Tyler",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.2357,
+    "mlAnomalyScore": 0.0946
+  },
+  {
+    "pitcherName": "Jax, Griffin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 17.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.2349,
+    "mlAnomalyScore": 0.07
+  },
+  {
+    "pitcherName": "Blanco, Ronel",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 19.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.2349,
+    "mlAnomalyScore": 0.1603
+  },
+  {
+    "pitcherName": "Tong, Jonah",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 3.2173,
+    "mlAnomalyScore": 0.1835
+  },
+  {
+    "pitcherName": "Flaherty, Jack",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.1624,
+    "mlAnomalyScore": 0.1235
+  },
+  {
+    "pitcherName": "Brazobán, Huascar",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.04,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.1586,
+    "mlAnomalyScore": 0.0822
+  },
+  {
+    "pitcherName": "Morgan, David",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.4,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.1579,
+    "mlAnomalyScore": 0.1066
+  },
+  {
+    "pitcherName": "Rucker, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.1374,
+    "mlAnomalyScore": 0.0702
+  },
+  {
+    "pitcherName": "Foster, Cameron",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 18.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.125,
+    "mlAnomalyScore": 0.1077
+  },
+  {
+    "pitcherName": "Bibee, Tanner",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 3.1154,
+    "mlAnomalyScore": 0.2105
+  },
+  {
+    "pitcherName": "Cano, Yennier",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 11.76,
+      "inducedVertBreak": 7.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 3.1017,
+    "mlAnomalyScore": 0.5003
+  },
+  {
+    "pitcherName": "Brash, Matt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.8,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.1006,
+    "mlAnomalyScore": 0.0785
+  },
+  {
+    "pitcherName": "Dallas, Chad",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.0875,
+    "mlAnomalyScore": 0.1342
+  },
+  {
+    "pitcherName": "Giolito, Lucas",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 17.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 3.0821,
+    "mlAnomalyScore": 0.131
+  },
+  {
+    "pitcherName": "Paddack, Chris",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.0748,
+    "mlAnomalyScore": 0.1458
+  },
+  {
+    "pitcherName": "Pivetta, Nick",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 20.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 3.0676,
+    "mlAnomalyScore": 0.3517
+  },
+  {
+    "pitcherName": "Sanders, Cam",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.0656,
+    "mlAnomalyScore": 0.1041
+  },
+  {
+    "pitcherName": "Megill, Trevor",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 18.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.0516,
+    "mlAnomalyScore": 0.1496
+  },
+  {
+    "pitcherName": "Johnson, Seth",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 17.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 3.0432,
+    "mlAnomalyScore": 0.0552
+  },
+  {
+    "pitcherName": "Smith-Shawver, AJ",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.92,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.0337,
+    "mlAnomalyScore": 0.0937
+  },
+  {
+    "pitcherName": "Marte, Yunior",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 11.04,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.0259,
+    "mlAnomalyScore": 0.081
+  },
+  {
+    "pitcherName": "Sandlin, David",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.0187,
+    "mlAnomalyScore": 0.0587
+  },
+  {
+    "pitcherName": "Adams, Travis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 3.0134,
+    "mlAnomalyScore": 0.0487
+  },
+  {
+    "pitcherName": "Peguero, Joel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.9979,
+    "mlAnomalyScore": 0.1081
+  },
+  {
+    "pitcherName": "Taylor, Grant",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 1.92,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.994,
+    "mlAnomalyScore": 0.2532
+  },
+  {
+    "pitcherName": "Cornielle, Alexander",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.76,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.9819,
+    "mlAnomalyScore": 0.1565
+  },
+  {
+    "pitcherName": "Englert, Mason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.9719,
+    "mlAnomalyScore": 0.076
+  },
+  {
+    "pitcherName": "Romano, Jordan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.9676,
+    "mlAnomalyScore": 0.1339
+  },
+  {
+    "pitcherName": "Pintaro, Jonathan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.9481,
+    "mlAnomalyScore": 0.0963
+  },
+  {
+    "pitcherName": "Karinchak, James",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 19.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.934,
+    "mlAnomalyScore": 0.1612
+  },
+  {
+    "pitcherName": "Abreu, Bryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.9313,
+    "mlAnomalyScore": 0.0517
+  },
+  {
+    "pitcherName": "Meyer, Max",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.9251,
+    "mlAnomalyScore": 0.0772
+  },
+  {
+    "pitcherName": "Alvarado, Elvis",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12.36,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.925,
+    "mlAnomalyScore": 0.1736
+  },
+  {
+    "pitcherName": "Cabrera, Jose",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.8,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8999,
+    "mlAnomalyScore": 0.0782
+  },
+  {
+    "pitcherName": "Myers, Tobias",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 20.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.8987,
+    "mlAnomalyScore": 0.3997
+  },
+  {
+    "pitcherName": "Adam, Jason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8828,
+    "mlAnomalyScore": 0.0844
+  },
+  {
+    "pitcherName": "Miller, Mason",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8799,
+    "mlAnomalyScore": 0.0528
+  },
+  {
+    "pitcherName": "Nicolas, Kyle",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.8773,
+    "mlAnomalyScore": 0.0617
+  },
+  {
+    "pitcherName": "Leiter, Jack",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.8704,
+    "mlAnomalyScore": 0.0591
+  },
+  {
+    "pitcherName": "Cruz, Steven",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.8,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8673,
+    "mlAnomalyScore": 0.0923
+  },
+  {
+    "pitcherName": "Cuas, Jose",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 8.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.8622,
+    "mlAnomalyScore": 0.5798
+  },
+  {
+    "pitcherName": "Soroka, Michael",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 8.04,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.861,
+    "mlAnomalyScore": 0.0766
+  },
+  {
+    "pitcherName": "Sterner, Justin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.04,
+      "inducedVertBreak": 17.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8607,
+    "mlAnomalyScore": 0.078
+  },
+  {
+    "pitcherName": "Cornelio, Riley",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8602,
+    "mlAnomalyScore": 0.0783
+  },
+  {
+    "pitcherName": "Ureña, Walbert",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 12.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8508,
+    "mlAnomalyScore": 0.1252
+  },
+  {
+    "pitcherName": "Estévez, Carlos",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8399,
+    "mlAnomalyScore": 0.0926
+  },
+  {
+    "pitcherName": "Brzykcy, Zach",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.8383,
+    "mlAnomalyScore": 0.1494
+  },
+  {
+    "pitcherName": "Sugano, Tomoyuki",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8308,
+    "mlAnomalyScore": 0.0831
+  },
+  {
+    "pitcherName": "Hicks, Jordan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.8,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8299,
+    "mlAnomalyScore": 0.0882
+  },
+  {
+    "pitcherName": "Díaz, Edwin",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.36,
+      "inducedVertBreak": 11.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.8163,
+    "mlAnomalyScore": 0.3665
+  },
+  {
+    "pitcherName": "Lowder, Rhett",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 13.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8135,
+    "mlAnomalyScore": 0.0724
+  },
+  {
+    "pitcherName": "Montero, Keider",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.8036,
+    "mlAnomalyScore": 0.0505
+  },
+  {
+    "pitcherName": "Murphy, Luke",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7895,
+    "mlAnomalyScore": 0.097
+  },
+  {
+    "pitcherName": "Shook, TJ",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.783,
+    "mlAnomalyScore": 0.0838
+  },
+  {
+    "pitcherName": "Lambert, Peter",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.92,
+      "inducedVertBreak": 17.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.7798,
+    "mlAnomalyScore": 0.1062
+  },
+  {
+    "pitcherName": "Brogdon, Connor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 17.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7717,
+    "mlAnomalyScore": 0.0844
+  },
+  {
+    "pitcherName": "McGee, Easton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7698,
+    "mlAnomalyScore": 0.1138
+  },
+  {
+    "pitcherName": "Sandlin, Nick",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.24,
+      "inducedVertBreak": 11.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.754,
+    "mlAnomalyScore": 0.3491
+  },
+  {
+    "pitcherName": "Helsley, Ryan",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 2.28,
+      "inducedVertBreak": 19.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.7491,
+    "mlAnomalyScore": 0.3442
+  },
+  {
+    "pitcherName": "Soriano, George",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7419,
+    "mlAnomalyScore": 0.0841
+  },
+  {
+    "pitcherName": "Van Eyk, CJ",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7345,
+    "mlAnomalyScore": 0.0952
+  },
+  {
+    "pitcherName": "Ribalta, Orlando",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 17.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7244,
+    "mlAnomalyScore": 0.0655
+  },
+  {
+    "pitcherName": "McGreevy, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7229,
+    "mlAnomalyScore": 0.0766
+  },
+  {
+    "pitcherName": "Curtis, Khristian",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.8,
+      "inducedVertBreak": 17.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.7124,
+    "mlAnomalyScore": 0.0681
+  },
+  {
+    "pitcherName": "Gilbert, Logan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7067,
+    "mlAnomalyScore": 0.0553
+  },
+  {
+    "pitcherName": "Franco, Jose",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.7029,
+    "mlAnomalyScore": 0.084
+  },
+  {
+    "pitcherName": "Kimbrel, Craig",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.64,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.6961,
+    "mlAnomalyScore": 0.151
+  },
+  {
+    "pitcherName": "Granillo, Andre",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.6858,
+    "mlAnomalyScore": 0.1131
+  },
+  {
+    "pitcherName": "Cole, Gerrit",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6786,
+    "mlAnomalyScore": 0.0706
+  },
+  {
+    "pitcherName": "Rodríguez, Yariel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6765,
+    "mlAnomalyScore": 0.051
+  },
+  {
+    "pitcherName": "Gastelum, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6677,
+    "mlAnomalyScore": 0.0947
+  },
+  {
+    "pitcherName": "Hernández, Elieser",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6559,
+    "mlAnomalyScore": 0.0748
+  },
+  {
+    "pitcherName": "Erceg, Lucas",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6446,
+    "mlAnomalyScore": 0.1254
+  },
+  {
+    "pitcherName": "Kolek, Stephen",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 13.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6388,
+    "mlAnomalyScore": 0.0854
+  },
+  {
+    "pitcherName": "Gaddis, Hunter",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.612,
+    "mlAnomalyScore": 0.0638
+  },
+  {
+    "pitcherName": "Rodriguez, Carlos",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.6056,
+    "mlAnomalyScore": 0.0681
+  },
+  {
+    "pitcherName": "Sproat, Brandon",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 12.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5864,
+    "mlAnomalyScore": 0.0807
+  },
+  {
+    "pitcherName": "Andrews, Tanner",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.5805,
+    "mlAnomalyScore": 0.0964
+  },
+  {
+    "pitcherName": "Pearson, Nate",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.36,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5626,
+    "mlAnomalyScore": 0.0463
+  },
+  {
+    "pitcherName": "Gonsolin, Tony",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5624,
+    "mlAnomalyScore": 0.0641
+  },
+  {
+    "pitcherName": "Cook, Alex",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 18.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.5545,
+    "mlAnomalyScore": 0.1113
+  },
+  {
+    "pitcherName": "Schmidt, Clarke",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5478,
+    "mlAnomalyScore": 0.0444
+  },
+  {
+    "pitcherName": "Rajcic, Max",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.32,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5206,
+    "mlAnomalyScore": 0.0755
+  },
+  {
+    "pitcherName": "Maxwell, Zach",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5198,
+    "mlAnomalyScore": 0.0695
+  },
+  {
+    "pitcherName": "Beeter, Clayton",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.5164,
+    "mlAnomalyScore": 0.1226
+  },
+  {
+    "pitcherName": "Lange, Alex",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 13.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5149,
+    "mlAnomalyScore": 0.0792
+  },
+  {
+    "pitcherName": "Paez, Jedixson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5142,
+    "mlAnomalyScore": 0.0595
+  },
+  {
+    "pitcherName": "Williams, Gavin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5126,
+    "mlAnomalyScore": 0.072
+  },
+  {
+    "pitcherName": "Gerber, Joey",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.5037,
+    "mlAnomalyScore": 0.0819
+  },
+  {
+    "pitcherName": "Martinez, Seth",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 13.44,
+      "inducedVertBreak": 10.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.4848,
+    "mlAnomalyScore": 0.5674
+  },
+  {
+    "pitcherName": "Gallen, Zac",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.24,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.482,
+    "mlAnomalyScore": 0.0796
+  },
+  {
+    "pitcherName": "Gray, Josiah",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.4811,
+    "mlAnomalyScore": 0.0677
+  },
+  {
+    "pitcherName": "Cerantola, Eric",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.4555,
+    "mlAnomalyScore": 0.0527
+  },
+  {
+    "pitcherName": "Abel, Mick",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.4448,
+    "mlAnomalyScore": 0.1123
+  },
+  {
+    "pitcherName": "Weaver, Luke",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 18.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.4409,
+    "mlAnomalyScore": 0.1182
+  },
+  {
+    "pitcherName": "Jameson, Drey",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.4298,
+    "mlAnomalyScore": 0.0824
+  },
+  {
+    "pitcherName": "Seabold, Connor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.4038,
+    "mlAnomalyScore": 0.0709
+  },
+  {
+    "pitcherName": "Miller, Bryce",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.396,
+    "mlAnomalyScore": 0.1099
+  },
+  {
+    "pitcherName": "Armstrong, Shawn",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.396,
+    "mlAnomalyScore": 0.0682
+  },
+  {
+    "pitcherName": "Peralta, Freddy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3844,
+    "mlAnomalyScore": 0.0598
+  },
+  {
+    "pitcherName": "Littell, Zack",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3789,
+    "mlAnomalyScore": 0.0433
+  },
+  {
+    "pitcherName": "Phillips, Connor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3769,
+    "mlAnomalyScore": 0.0589
+  },
+  {
+    "pitcherName": "Sims, Lucas",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3757,
+    "mlAnomalyScore": 0.0419
+  },
+  {
+    "pitcherName": "Pushard, Matt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.375,
+    "mlAnomalyScore": 0.0514
+  },
+  {
+    "pitcherName": "Lorenzen, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.2,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3725,
+    "mlAnomalyScore": 0.0628
+  },
+  {
+    "pitcherName": "Rodríguez, José",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.44,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3637,
+    "mlAnomalyScore": 0.0744
+  },
+  {
+    "pitcherName": "Cavalli, Cade",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.3223,
+    "mlAnomalyScore": 0.079
+  },
+  {
+    "pitcherName": "Law, Derek",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.3181,
+    "mlAnomalyScore": 0.107
+  },
+  {
+    "pitcherName": "Walker, Taijuan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 17.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2879,
+    "mlAnomalyScore": 0.0535
+  },
+  {
+    "pitcherName": "Espino, Daniel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2853,
+    "mlAnomalyScore": 0.0434
+  },
+  {
+    "pitcherName": "Carrillo, Gerardo",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.72,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2823,
+    "mlAnomalyScore": 0.0645
+  },
+  {
+    "pitcherName": "Núñez, Dedniel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.278,
+    "mlAnomalyScore": 0.0692
+  },
+  {
+    "pitcherName": "Loáisiga, Jonathan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 13.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2724,
+    "mlAnomalyScore": 0.0545
+  },
+  {
+    "pitcherName": "Bradley, Taj",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 5.88,
+      "inducedVertBreak": 18.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.2601,
+    "mlAnomalyScore": 0.1248
+  },
+  {
+    "pitcherName": "Lawrence, Justin",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12,
+      "inducedVertBreak": 11.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.2537,
+    "mlAnomalyScore": 0.4604
+  },
+  {
+    "pitcherName": "Weissert, Greg",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 11.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.2451,
+    "mlAnomalyScore": 0.252
+  },
+  {
+    "pitcherName": "Graceffo, Gordon",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.2367,
+    "mlAnomalyScore": 0.1214
+  },
+  {
+    "pitcherName": "Rangel, Alan",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.6,
+      "inducedVertBreak": 19.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.2331,
+    "mlAnomalyScore": 0.4505
+  },
+  {
+    "pitcherName": "Weisenburger, Jack",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.2238,
+    "mlAnomalyScore": 0.0493
+  },
+  {
+    "pitcherName": "Smith, Dylan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.2235,
+    "mlAnomalyScore": 0.1092
+  },
+  {
+    "pitcherName": "Ross, Joe",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.48,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2143,
+    "mlAnomalyScore": 0.0726
+  },
+  {
+    "pitcherName": "López, Reynaldo",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2072,
+    "mlAnomalyScore": 0.0418
+  },
+  {
+    "pitcherName": "Greene, Hunter",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.2042,
+    "mlAnomalyScore": 0.0404
+  },
+  {
+    "pitcherName": "Seymour, Carson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 12.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1979,
+    "mlAnomalyScore": 0.0707
+  },
+  {
+    "pitcherName": "Estes, Joey",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1923,
+    "mlAnomalyScore": 0.0863
+  },
+  {
+    "pitcherName": "Pfaadt, Brandon",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1802,
+    "mlAnomalyScore": 0.0867
+  },
+  {
+    "pitcherName": "Martinez, Justin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 10.2,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1532,
+    "mlAnomalyScore": 0.0694
+  },
+  {
+    "pitcherName": "Espada, Jose",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 18.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.1431,
+    "mlAnomalyScore": 0.1103
+  },
+  {
+    "pitcherName": "Elder, Bryce",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.2,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.1323,
+    "mlAnomalyScore": 0.1127
+  },
+  {
+    "pitcherName": "Baz, Shane",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1277,
+    "mlAnomalyScore": 0.052
+  },
+  {
+    "pitcherName": "Blewett, Scott",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.1271,
+    "mlAnomalyScore": 0.0697
+  },
+  {
+    "pitcherName": "deGrom, Jacob",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.1104,
+    "mlAnomalyScore": 0.0846
+  },
+  {
+    "pitcherName": "Stewart, Brock",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.1032,
+    "mlAnomalyScore": 0.1139
+  },
+  {
+    "pitcherName": "Kremer, Dean",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.0941,
+    "mlAnomalyScore": 0.0782
+  },
+  {
+    "pitcherName": "Ralston, Jack",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 5.4,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.0876,
+    "mlAnomalyScore": 0.2904
+  },
+  {
+    "pitcherName": "Herget, Jimmy",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.84,
+      "inducedVertBreak": 8.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.0854,
+    "mlAnomalyScore": 0.5905
+  },
+  {
+    "pitcherName": "Smith, Cade",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.0844,
+    "mlAnomalyScore": 0.0388
+  },
+  {
+    "pitcherName": "Leiter Jr., Mark",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.082,
+    "mlAnomalyScore": 0.066
+  },
+  {
+    "pitcherName": "Fuentes, Didier",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.08,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.0675,
+    "mlAnomalyScore": 0.0925
+  },
+  {
+    "pitcherName": "Antone, Tejay",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.56,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.0453,
+    "mlAnomalyScore": 0.0655
+  },
+  {
+    "pitcherName": "Junk, Janson",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 2.0343,
+    "mlAnomalyScore": 0.0818
+  },
+  {
+    "pitcherName": "Schreiber, John",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 10.56,
+      "inducedVertBreak": 10.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 2.0295,
+    "mlAnomalyScore": 0.4027
+  },
+  {
+    "pitcherName": "Kelly, Merrill",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 2.0251,
+    "mlAnomalyScore": 0.1123
+  },
+  {
+    "pitcherName": "McDougal, Tanner",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.0202,
+    "mlAnomalyScore": 0.0584
+  },
+  {
+    "pitcherName": "Ober, Bailey",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.013,
+    "mlAnomalyScore": 0.088
+  },
+  {
+    "pitcherName": "Fermin, José",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.56,
+      "inducedVertBreak": 16.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 2.0094,
+    "mlAnomalyScore": 0.0407
+  },
+  {
+    "pitcherName": "Yesavage, Trey",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.2,
+      "inducedVertBreak": 19.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 2.0009,
+    "mlAnomalyScore": 0.3991
+  },
+  {
+    "pitcherName": "Kochanowicz, Jack",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.989,
+    "mlAnomalyScore": 0.0673
+  },
+  {
+    "pitcherName": "Soriano, José",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9841,
+    "mlAnomalyScore": 0.0504
+  },
+  {
+    "pitcherName": "Gervase, Paul",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.72,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9561,
+    "mlAnomalyScore": 0.0846
+  },
+  {
+    "pitcherName": "Pereda, Jhonny",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9552,
+    "mlAnomalyScore": 0.0511
+  },
+  {
+    "pitcherName": "Silseth, Chase",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9537,
+    "mlAnomalyScore": 0.056
+  },
+  {
+    "pitcherName": "Tidwell, Blade",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9394,
+    "mlAnomalyScore": 0.0385
+  },
+  {
+    "pitcherName": "Treinen, Blake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.96,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9351,
+    "mlAnomalyScore": 0.0651
+  },
+  {
+    "pitcherName": "Ferguson, Tyler",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 13.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.9306,
+    "mlAnomalyScore": 0.0888
+  },
+  {
+    "pitcherName": "Curry, Xzavion",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 5.28,
+      "inducedVertBreak": 18.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.8852,
+    "mlAnomalyScore": 0.2134
+  },
+  {
+    "pitcherName": "Webb, Jacob",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.8534,
+    "mlAnomalyScore": 0.069
+  },
+  {
+    "pitcherName": "Johnson, Pierce",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.72,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.8515,
+    "mlAnomalyScore": 0.0491
+  },
+  {
+    "pitcherName": "Burrows, Mike",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.76,
+      "inducedVertBreak": 16.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.8335,
+    "mlAnomalyScore": 0.0397
+  },
+  {
+    "pitcherName": "Stallings, Garrett",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.96,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.8326,
+    "mlAnomalyScore": 0.103
+  },
+  {
+    "pitcherName": "Castillo, Luis",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 12,
+      "inducedVertBreak": 12.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.8195,
+    "mlAnomalyScore": 0.199
+  },
+  {
+    "pitcherName": "Anderson, Drew",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.8164,
+    "mlAnomalyScore": 0.0601
+  },
+  {
+    "pitcherName": "Scherzer, Max",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.8054,
+    "mlAnomalyScore": 0.0679
+  },
+  {
+    "pitcherName": "Velasquez, Vince",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 3.96,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.803,
+    "mlAnomalyScore": 0.0842
+  },
+  {
+    "pitcherName": "Melton, Troy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7976,
+    "mlAnomalyScore": 0.0679
+  },
+  {
+    "pitcherName": "Woods Richardson, Simeon",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.7925,
+    "mlAnomalyScore": 0.0943
+  },
+  {
+    "pitcherName": "Kelly, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7917,
+    "mlAnomalyScore": 0.0708
+  },
+  {
+    "pitcherName": "Jobe, Jackson",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7801,
+    "mlAnomalyScore": 0.0377
+  },
+  {
+    "pitcherName": "Palencia, Daniel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7489,
+    "mlAnomalyScore": 0.0542
+  },
+  {
+    "pitcherName": "Collyer, Gavin",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.76,
+      "inducedVertBreak": 12.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.7455,
+    "mlAnomalyScore": 0.2001
+  },
+  {
+    "pitcherName": "Bidois, Brandan",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.48,
+      "inducedVertBreak": 19.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.7283,
+    "mlAnomalyScore": 0.2944
+  },
+  {
+    "pitcherName": "Perkins, Jack",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7235,
+    "mlAnomalyScore": 0.0537
+  },
+  {
+    "pitcherName": "Gómez, Yoendrys",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.7069,
+    "mlAnomalyScore": 0.0705
+  },
+  {
+    "pitcherName": "Manoah, Alek",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.6937,
+    "mlAnomalyScore": 0.0829
+  },
+  {
+    "pitcherName": "Nelson, Ryne",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 2.88,
+      "inducedVertBreak": 19.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.6902,
+    "mlAnomalyScore": 0.1751
+  },
+  {
+    "pitcherName": "Wheeler, Zack",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.6886,
+    "mlAnomalyScore": 0.1274
+  },
+  {
+    "pitcherName": "Martin, Trevor",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6692,
+    "mlAnomalyScore": 0.0846
+  },
+  {
+    "pitcherName": "Watson, Ryan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6625,
+    "mlAnomalyScore": 0.0524
+  },
+  {
+    "pitcherName": "Thornton, Trent",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.662,
+    "mlAnomalyScore": 0.0734
+  },
+  {
+    "pitcherName": "Irvin, Jake",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6563,
+    "mlAnomalyScore": 0.0603
+  },
+  {
+    "pitcherName": "Vásquez, Randy",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6399,
+    "mlAnomalyScore": 0.0527
+  },
+  {
+    "pitcherName": "Ríos, Yacksel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 16.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6252,
+    "mlAnomalyScore": 0.0364
+  },
+  {
+    "pitcherName": "Woo, Bryan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.6242,
+    "mlAnomalyScore": 0.0982
+  },
+  {
+    "pitcherName": "Beck, Brendan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.6,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.6202,
+    "mlAnomalyScore": 0.096
+  },
+  {
+    "pitcherName": "Morris, Andrew",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.44,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.6183,
+    "mlAnomalyScore": 0.1845
+  },
+  {
+    "pitcherName": "Duarte, Daniel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6148,
+    "mlAnomalyScore": 0.0417
+  },
+  {
+    "pitcherName": "Varland, Louis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.6045,
+    "mlAnomalyScore": 0.034
+  },
+  {
+    "pitcherName": "Senga, Kodai",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.603,
+    "mlAnomalyScore": 0.0505
+  },
+  {
+    "pitcherName": "Phillips, Evan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5929,
+    "mlAnomalyScore": 0.0719
+  },
+  {
+    "pitcherName": "Rea, Colin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 13.44
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5876,
+    "mlAnomalyScore": 0.067
+  },
+  {
+    "pitcherName": "May, Dustin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.72,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5824,
+    "mlAnomalyScore": 0.0568
+  },
+  {
+    "pitcherName": "Agnos, Zach",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.84,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5541,
+    "mlAnomalyScore": 0.074
+  },
+  {
+    "pitcherName": "Kirby, George",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5424,
+    "mlAnomalyScore": 0.0412
+  },
+  {
+    "pitcherName": "Singer, Brady",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5404,
+    "mlAnomalyScore": 0.0895
+  },
+  {
+    "pitcherName": "Winn, Keaton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.521,
+    "mlAnomalyScore": 0.0582
+  },
+  {
+    "pitcherName": "Smith, Shane",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.5209,
+    "mlAnomalyScore": 0.0497
+  },
+  {
+    "pitcherName": "Stock, Robert",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.48,
+      "inducedVertBreak": 10.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 1.5198,
+    "mlAnomalyScore": 0.4151
+  },
+  {
+    "pitcherName": "Jones, Jared",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4996,
+    "mlAnomalyScore": 0.0456
+  },
+  {
+    "pitcherName": "García, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4975,
+    "mlAnomalyScore": 0.0485
+  },
+  {
+    "pitcherName": "Kelly, Kevin",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.96,
+      "inducedVertBreak": 9.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 1.4963,
+    "mlAnomalyScore": 0.5047
+  },
+  {
+    "pitcherName": "Severino, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4923,
+    "mlAnomalyScore": 0.0359
+  },
+  {
+    "pitcherName": "Kelly, Zack",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4914,
+    "mlAnomalyScore": 0.049
+  },
+  {
+    "pitcherName": "Hill, Jaden",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.4843,
+    "mlAnomalyScore": 0.0854
+  },
+  {
+    "pitcherName": "Hiraldo, Yaramil",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 19.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.4638,
+    "mlAnomalyScore": 0.25
+  },
+  {
+    "pitcherName": "Hoffmann, Andrew",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.28,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.4443,
+    "mlAnomalyScore": 0.1259
+  },
+  {
+    "pitcherName": "Kingham, Nolan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.6,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.436,
+    "mlAnomalyScore": 0.0537
+  },
+  {
+    "pitcherName": "Kelly, Antwone",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.08,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4348,
+    "mlAnomalyScore": 0.0465
+  },
+  {
+    "pitcherName": "Waguespack, Jacob",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 2.88,
+      "inducedVertBreak": 18.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.4289,
+    "mlAnomalyScore": 0.3633
+  },
+  {
+    "pitcherName": "Dotel, Wilber",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4163,
+    "mlAnomalyScore": 0.0385
+  },
+  {
+    "pitcherName": "Muñoz, Andrés",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.04,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4161,
+    "mlAnomalyScore": 0.065
+  },
+  {
+    "pitcherName": "Matthews, Zebby",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.4134,
+    "mlAnomalyScore": 0.0363
+  },
+  {
+    "pitcherName": "Wacha, Michael",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 18
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.4034,
+    "mlAnomalyScore": 0.1118
+  },
+  {
+    "pitcherName": "Shugart, Chase",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3956,
+    "mlAnomalyScore": 0.0542
+  },
+  {
+    "pitcherName": "Arrighetti, Spencer",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.4,
+      "inducedVertBreak": 13.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.3952,
+    "mlAnomalyScore": 0.1448
+  },
+  {
+    "pitcherName": "Zuber, Tyler",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 15.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3834,
+    "mlAnomalyScore": 0.058
+  },
+  {
+    "pitcherName": "Hartlieb, Geoff",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3828,
+    "mlAnomalyScore": 0.0585
+  },
+  {
+    "pitcherName": "Muñoz, Roddery",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.28,
+      "inducedVertBreak": 13.56
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3797,
+    "mlAnomalyScore": 0.0495
+  },
+  {
+    "pitcherName": "Baker, Bryan",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.72,
+      "inducedVertBreak": 19.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.3778,
+    "mlAnomalyScore": 0.1828
+  },
+  {
+    "pitcherName": "Duran, Carlos",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 12.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.377,
+    "mlAnomalyScore": 0.1374
+  },
+  {
+    "pitcherName": "Scott, Christian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.375,
+    "mlAnomalyScore": 0.066
+  },
+  {
+    "pitcherName": "Zuñiga, Guillo",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3639,
+    "mlAnomalyScore": 0.079
+  },
+  {
+    "pitcherName": "Keller, Brian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3569,
+    "mlAnomalyScore": 0.0534
+  },
+  {
+    "pitcherName": "Go, Woo-Suk",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 6.96,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3515,
+    "mlAnomalyScore": 0.0534
+  },
+  {
+    "pitcherName": "Joyce, Ben",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.48,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.322,
+    "mlAnomalyScore": 0.0642
+  },
+  {
+    "pitcherName": "Klein, Will",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.3184,
+    "mlAnomalyScore": 0.0691
+  },
+  {
+    "pitcherName": "Hancock, Emerson",
+    "armSlotCategory": "Sidearm",
+    "actualMovement": {
+      "horizBreak": 12.12,
+      "inducedVertBreak": 9
+    },
+    "slotAverageMovement": {
+      "horizBreak": 11.9657,
+      "inducedVertBreak": 9.8571
+    },
+    "deviationScore": 1.3084,
+    "mlAnomalyScore": 0.5023
+  },
+  {
+    "pitcherName": "Wilson, Bryse",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.3035,
+    "mlAnomalyScore": 0.0595
+  },
+  {
+    "pitcherName": "Ashcraft, Braxton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2867,
+    "mlAnomalyScore": 0.0563
+  },
+  {
+    "pitcherName": "Canning, Griffin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2801,
+    "mlAnomalyScore": 0.0509
+  },
+  {
+    "pitcherName": "Fisher, Braydon",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 17.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.2684,
+    "mlAnomalyScore": 0.0966
+  },
+  {
+    "pitcherName": "Roa, Christian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 13.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2673,
+    "mlAnomalyScore": 0.0406
+  },
+  {
+    "pitcherName": "Brebbia, John",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2643,
+    "mlAnomalyScore": 0.0481
+  },
+  {
+    "pitcherName": "Trivino III, Lou",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2569,
+    "mlAnomalyScore": 0.0437
+  },
+  {
+    "pitcherName": "Yamamoto, Yoshinobu",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.28,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2491,
+    "mlAnomalyScore": 0.0353
+  },
+  {
+    "pitcherName": "Buehler, Walker",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.8,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.2291,
+    "mlAnomalyScore": 0.0611
+  },
+  {
+    "pitcherName": "Gordon, Tanner",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2286,
+    "mlAnomalyScore": 0.0931
+  },
+  {
+    "pitcherName": "Martin, Chris",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2184,
+    "mlAnomalyScore": 0.053
+  },
+  {
+    "pitcherName": "Harvey, Hunter",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.24,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.2157,
+    "mlAnomalyScore": 0.0601
+  },
+  {
+    "pitcherName": "Holmes, Grant",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2059,
+    "mlAnomalyScore": 0.0479
+  },
+  {
+    "pitcherName": "McFarlane, Alex",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.36,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.2004,
+    "mlAnomalyScore": 0.0692
+  },
+  {
+    "pitcherName": "Molina, Anthony",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 17.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.1801,
+    "mlAnomalyScore": 0.0959
+  },
+  {
+    "pitcherName": "Patrick, Chad",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1766,
+    "mlAnomalyScore": 0.0644
+  },
+  {
+    "pitcherName": "Ritchie, JR",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.24,
+      "inducedVertBreak": 14.4
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1752,
+    "mlAnomalyScore": 0.0646
+  },
+  {
+    "pitcherName": "Anderson, Jack",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 18.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 1.1413,
+    "mlAnomalyScore": 0.3041
+  },
+  {
+    "pitcherName": "Schultz, Paxton",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1404,
+    "mlAnomalyScore": 0.0471
+  },
+  {
+    "pitcherName": "Brown, Ben",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 15.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1347,
+    "mlAnomalyScore": 0.0341
+  },
+  {
+    "pitcherName": "Robles, Victor",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.1323,
+    "mlAnomalyScore": 0.0941
+  },
+  {
+    "pitcherName": "Solesky, Chase",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.64,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.1273,
+    "mlAnomalyScore": 0.0967
+  },
+  {
+    "pitcherName": "Medina, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1241,
+    "mlAnomalyScore": 0.0383
+  },
+  {
+    "pitcherName": "Hernández, Carlos",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9.12,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1204,
+    "mlAnomalyScore": 0.051
+  },
+  {
+    "pitcherName": "Peterson, Austin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.1134,
+    "mlAnomalyScore": 0.0673
+  },
+  {
+    "pitcherName": "Dollander, Chase",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.52,
+      "inducedVertBreak": 12.96
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.1114,
+    "mlAnomalyScore": 0.1448
+  },
+  {
+    "pitcherName": "Miller, Bobby",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.2,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.103,
+    "mlAnomalyScore": 0.0499
+  },
+  {
+    "pitcherName": "Kerry, Brett",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.36,
+      "inducedVertBreak": 17.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.0876,
+    "mlAnomalyScore": 0.0989
+  },
+  {
+    "pitcherName": "De Los Santos, Enyel",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 11.16,
+      "inducedVertBreak": 13.68
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 1.0862,
+    "mlAnomalyScore": 0.1205
+  },
+  {
+    "pitcherName": "Beck, Tristan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 15.84
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.0802,
+    "mlAnomalyScore": 0.0343
+  },
+  {
+    "pitcherName": "Warren, Will",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.32,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.0608,
+    "mlAnomalyScore": 0.0683
+  },
+  {
+    "pitcherName": "Crow, Coleman",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.56,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 1.047,
+    "mlAnomalyScore": 0.0596
+  },
+  {
+    "pitcherName": "Morillo, Juan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 16.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 1.0078,
+    "mlAnomalyScore": 0.062
+  },
+  {
+    "pitcherName": "Waldron, Matt",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.8,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.9968,
+    "mlAnomalyScore": 0.0555
+  },
+  {
+    "pitcherName": "Bazardo, Eduard",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 14.04
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.973,
+    "mlAnomalyScore": 0.0534
+  },
+  {
+    "pitcherName": "Gusto, Ryan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 4.68,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.925,
+    "mlAnomalyScore": 0.0828
+  },
+  {
+    "pitcherName": "Phillips, Tyler",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.76,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.9212,
+    "mlAnomalyScore": 0.045
+  },
+  {
+    "pitcherName": "Ginkel, Kevin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.9188,
+    "mlAnomalyScore": 0.0451
+  },
+  {
+    "pitcherName": "Blalock, Bradley",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.6,
+      "inducedVertBreak": 18.72
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.9163,
+    "mlAnomalyScore": 0.2558
+  },
+  {
+    "pitcherName": "Ekness, Josh",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.44,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.8991,
+    "mlAnomalyScore": 0.0748
+  },
+  {
+    "pitcherName": "Mikolas, Miles",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.56,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.8894,
+    "mlAnomalyScore": 0.061
+  },
+  {
+    "pitcherName": "Teng, Kai-Wei",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 13.32
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 0.8893,
+    "mlAnomalyScore": 0.096
+  },
+  {
+    "pitcherName": "White, Josh",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.56,
+      "inducedVertBreak": 17.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.8734,
+    "mlAnomalyScore": 0.1839
+  },
+  {
+    "pitcherName": "Lazar, Max",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 3.12,
+      "inducedVertBreak": 18.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.8722,
+    "mlAnomalyScore": 0.1422
+  },
+  {
+    "pitcherName": "Holderman, Colin",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 9.84,
+      "inducedVertBreak": 12.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 0.8574,
+    "mlAnomalyScore": 0.0973
+  },
+  {
+    "pitcherName": "Murray, Jayden",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 15.36
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.8483,
+    "mlAnomalyScore": 0.0588
+  },
+  {
+    "pitcherName": "Knack, Landon",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.32,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.833,
+    "mlAnomalyScore": 0.1776
+  },
+  {
+    "pitcherName": "Rasmussen, Drew",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.56,
+      "inducedVertBreak": 17.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.8127,
+    "mlAnomalyScore": 0.1609
+  },
+  {
+    "pitcherName": "Henriquez, Edgardo",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 15.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.8068,
+    "mlAnomalyScore": 0.0384
+  },
+  {
+    "pitcherName": "Gibson, Trey",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 14.76
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.8014,
+    "mlAnomalyScore": 0.0469
+  },
+  {
+    "pitcherName": "Santos, Winston",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 9,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.7904,
+    "mlAnomalyScore": 0.0441
+  },
+  {
+    "pitcherName": "Lugo, Seth",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 15.24
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.7764,
+    "mlAnomalyScore": 0.0569
+  },
+  {
+    "pitcherName": "Assad, Javier",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.28,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.7663,
+    "mlAnomalyScore": 0.0878
+  },
+  {
+    "pitcherName": "Ross, Dylan",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 16.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.7596,
+    "mlAnomalyScore": 0.0911
+  },
+  {
+    "pitcherName": "McCullers Jr., Lance",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 14.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.7521,
+    "mlAnomalyScore": 0.0463
+  },
+  {
+    "pitcherName": "King, Michael",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.56,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.7332,
+    "mlAnomalyScore": 0.0556
+  },
+  {
+    "pitcherName": "Houser, Adrian",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.7115,
+    "mlAnomalyScore": 0.0485
+  },
+  {
+    "pitcherName": "Faucher, Calvin",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 14.28
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.6867,
+    "mlAnomalyScore": 0.0478
+  },
+  {
+    "pitcherName": "Iglesias, Raisel",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.88,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.6712,
+    "mlAnomalyScore": 0.0537
+  },
+  {
+    "pitcherName": "Bigge, Hunter",
+    "armSlotCategory": "Extreme Over-the-Top",
+    "actualMovement": {
+      "horizBreak": 4.08,
+      "inducedVertBreak": 18.6
+    },
+    "slotAverageMovement": {
+      "horizBreak": 3.88,
+      "inducedVertBreak": 18.0462
+    },
+    "deviationScore": 0.6635,
+    "mlAnomalyScore": 0.1268
+  },
+  {
+    "pitcherName": "Holman, Grant",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 15.48
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.659,
+    "mlAnomalyScore": 0.0527
+  },
+  {
+    "pitcherName": "Martinez, Nick",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 6.12,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.6448,
+    "mlAnomalyScore": 0.0904
+  },
+  {
+    "pitcherName": "Boyle, Joe",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.68,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.6037,
+    "mlAnomalyScore": 0.0721
+  },
+  {
+    "pitcherName": "Rodriguez, Bradgley",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.88,
+      "inducedVertBreak": 17.16
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.5775,
+    "mlAnomalyScore": 0.0555
+  },
+  {
+    "pitcherName": "Clarke, Taylor",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.52,
+      "inducedVertBreak": 16.2
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.5685,
+    "mlAnomalyScore": 0.0568
+  },
+  {
+    "pitcherName": "Cannon, Jonathan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 7.8,
+      "inducedVertBreak": 14.64
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.5348,
+    "mlAnomalyScore": 0.0673
+  },
+  {
+    "pitcherName": "Keller, Mitch",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.64,
+      "inducedVertBreak": 15.12
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.4894,
+    "mlAnomalyScore": 0.048
+  },
+  {
+    "pitcherName": "Morales, Luis",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 14.52
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.4732,
+    "mlAnomalyScore": 0.0528
+  },
+  {
+    "pitcherName": "Brieske, Beau",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.16,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.4555,
+    "mlAnomalyScore": 0.0997
+  },
+  {
+    "pitcherName": "Vest, Will",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.88,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.3827,
+    "mlAnomalyScore": 0.0824
+  },
+  {
+    "pitcherName": "Bido, Osvaldo",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.52,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.3196,
+    "mlAnomalyScore": 0.0504
+  },
+  {
+    "pitcherName": "Suárez, Albert",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.76,
+      "inducedVertBreak": 16.92
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.3073,
+    "mlAnomalyScore": 0.0528
+  },
+  {
+    "pitcherName": "Blackburn, Paul",
+    "armSlotCategory": "High 3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 5.28,
+      "inducedVertBreak": 16.8
+    },
+    "slotAverageMovement": {
+      "horizBreak": 5.532,
+      "inducedVertBreak": 16.7378
+    },
+    "deviationScore": 0.2782,
+    "mlAnomalyScore": 0.0717
+  },
+  {
+    "pitcherName": "Ramírez, Yohan",
+    "armSlotCategory": "3/4 Slot",
+    "actualMovement": {
+      "horizBreak": 10.68,
+      "inducedVertBreak": 13.08
+    },
+    "slotAverageMovement": {
+      "horizBreak": 10.5498,
+      "inducedVertBreak": 12.9268
+    },
+    "deviationScore": 0.2278,
+    "mlAnomalyScore": 0.1331
+  },
+  {
+    "pitcherName": "Pecko, Ethan",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.4,
+      "inducedVertBreak": 15
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.209,
+    "mlAnomalyScore": 0.0385
+  },
+  {
+    "pitcherName": "Miles, Spencer",
+    "armSlotCategory": "Mid Slot",
+    "actualMovement": {
+      "horizBreak": 8.16,
+      "inducedVertBreak": 14.88
+    },
+    "slotAverageMovement": {
+      "horizBreak": 8.243,
+      "inducedVertBreak": 14.874
+    },
+    "deviationScore": 0.0868,
+    "mlAnomalyScore": 0.0422
+  }
+]
