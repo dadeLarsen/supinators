@@ -1,16 +1,19 @@
 # Supinators backend
 
 The TypeScript scoring engine and the `GET /outliers` Lambda handler. Scoring is
-complete and runs locally; S3 ingestion and the API Gateway stack are still to come
-(phases 1 and 3 below).
+complete and runs locally, including righty/lefty peer groups, a cut/supination
+score used as the default ranking, and an optional `?hand=R|L` response filter.
+S3 ingestion and the API Gateway stack are still to come (phases 1 and 3 below).
 
 ## Current state
 
 | Piece | Status |
 | --- | --- |
 | CSV parsing, aggregation, arm-slot bucketing | Done (`src/csv.ts`, `src/scoring.ts`) |
+| `p_throws` parsing, hand-scoped peer groups and forests | Done (`src/scoring.ts`) |
 | Isolation Forest + deviation score | Done, byte-identical to the demo fixture |
-| `GET /outliers` handler (payload v2.0, CORS, errors) | Done (`src/handler.ts`) |
+| Cut/supination score (default ranking) | Done (`src/scoring.ts`) |
+| `GET /outliers` handler (payload v2.0, CORS, `?hand=R\|L`, errors) | Done (`src/handler.ts`) |
 | Structured JSON request logging | Done (`src/logging.ts`) |
 | Local API server | Done (`src/dev-server.ts`) |
 | Reading the CSV from S3 | Not started (`src/data-source.ts` reads disk) |
@@ -23,10 +26,11 @@ dependencies.
 
 ```bash
 cd backend
-npm install            # typescript + @types/node (dev only)
-npm run dev:api        # GET http://127.0.0.1:3000/outliers
-npm test               # node --test
+npm install              # typescript + @types/node (dev only)
+npm run dev:api          # GET http://127.0.0.1:3000/outliers
+npm test                 # node --test
 npm run typecheck
+npm run refresh:data     # re-download the Savant CSV from both throwing hands
 ```
 
 Then point the frontend at it:
@@ -44,6 +48,34 @@ variables only for now; Lambda configuration arrives with the infra phase.
 The handler accepts `/outliers` and stage-prefixed paths such as `/prod/outliers`, and
 returns a top-level `OutlierResult[]` array. It handles `OPTIONS` preflights itself so
 it also works behind a Lambda Function URL without gateway-managed CORS.
+
+Use `?hand=R` or `?hand=L` to narrow the response to one throwing hand (invalid values
+return 400). Every result also carries `pitchingHand`, and scoring itself is scoped by
+hand: righties only see righty peers and lefties only see lefty peers, both for the arm
+slot average and for the Isolation Forest anomaly baseline.
+
+Results are ordered by `supinationScore` descending, with `deviationScore` as a tie-break.
+The supination score is `slotAverageMovement.horizBreak - actualMovement.horizBreak`:
+because Statcast's arm-relative break is positive for both hands, a positive score means
+the pitcher's horizontal break is closer to 0 (more cut) than their hand/slot peers.
+There is no hard cutoff — the score is continuous.
+
+## Data source and handedness
+
+The sample CSV includes a `p_throws` column with real throwing hands. The old export
+was filtered to right-handers only; `scripts/refresh-statcast.mjs` fetches both
+leaderboards using Baseball Savant's `pitcher_throws=R` and `pitcher_throws=L` URL
+parameters, tags the rows, and writes the combined file:
+
+```bash
+npm run refresh:data              # current season (2026)
+node ../scripts/refresh-statcast.mjs 2025 /tmp/four-seam-2025.csv
+```
+
+Rows with a blank or unrecognized `p_throws` are skipped. Arm angle is not used as a
+handedness proxy — sidearm right-handers have negative angles, so that heuristic puts
+them in the lefty bucket. `p_throws` is therefore a required column in any CSV the
+Lambda scores.
 
 ## Logging
 
@@ -106,13 +138,14 @@ React frontend (VITE_API_BASE_URL)
 ## Phase 2 — Lambda scoring engine (ported; S3 read pending)
 
 - Port `StatcastAPIClient` and `OutlierEngine` to TypeScript.
-- Read the CSV object from S3, keep `player_name`, `api_break_x_arm`,
+- Read the CSV object from S3, keep `player_name`, `p_throws`, `api_break_x_arm`,
   `api_break_z_induced`, and `arm_angle`, and drop rows with missing values.
 - Convert break values from feet to inches (`× 12`).
-- Aggregate by pitcher, classify arm slots with the existing thresholds
-  (`≤15`, `≤25`, `≤45`, `≤55`, otherwise extreme over-the-top), and compute each
-  slot's average movement.
-- Compute the Isolation Forest anomaly score and the combined deviation score.
+- Aggregate by (throwing hand, pitcher), classify arm slots with the existing
+  thresholds (`≤15`, `≤25`, `≤45`, `≤55`, otherwise extreme over-the-top), and
+  compute each hand/slot bucket's average movement.
+- Fit one Isolation Forest per throwing hand and compute the combined deviation score.
+- Compute the cut/supination score against the hand/slot peer average and rank by it.
 - Return the same JSON shape the frontend already consumes (`frontend/src/types.ts`).
 - Add unit tests against the sample CSV and compare a few values with the Java output.
 - Open decision: compute per request or precompute after each upload and cache JSON.
@@ -124,7 +157,8 @@ remaining piece.
 
 ## Phase 3 — API layer (next step)
 
-- Expose `GET /outliers` through a Lambda Function URL or API Gateway.
+- Expose `GET /outliers` through a Lambda Function URL or API Gateway; support
+  `?hand=R|L` (already implemented in the handler).
 - Add CORS for local development and the deployed frontend origin.
 - Use environment variables for the bucket name and object key.
 - Apply least-privilege IAM (`s3:GetObject` on the data prefix only).
@@ -162,9 +196,11 @@ moves to S3, plus `s3:GetObject` scoped to the raw prefix.
 ```ts
 interface OutlierResult {
   pitcherName: string
+  pitchingHand: 'R' | 'L'
   armSlotCategory?: string
   actualMovement: { horizBreak: number; inducedVertBreak: number }
   slotAverageMovement: { horizBreak: number; inducedVertBreak: number }
+  supinationScore: number
   deviationScore: number
   mlAnomalyScore: number
 }

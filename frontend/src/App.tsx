@@ -101,7 +101,7 @@ function App() {
             </div>
             <div>
               <dt>Ranked by</dt>
-              <dd>Deviation</dd>
+              <dd>Cut</dd>
             </div>
           </dl>
         </section>
@@ -126,8 +126,8 @@ function App() {
             : 'Connected to the Supinators analytics API.'}
         </p>
         <p>
-          Deviation score = movement distance from the arm-slot average × (1 + ML
-          anomaly score).
+          Cut = same-hand, same-slot average horizontal break minus actual break;
+          positive means more cut than peers.
         </p>
       </footer>
 

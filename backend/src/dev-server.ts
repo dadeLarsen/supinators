@@ -26,6 +26,9 @@ const server = createServer((request, response) => {
 
   void handler({
     rawPath: url.pathname,
+    // Match API Gateway payload v2 so ?hand=R|L works locally too.
+    rawQueryString: url.search.slice(1),
+    queryStringParameters: Object.fromEntries(url.searchParams),
     headers,
     requestContext: {
       requestId: `local-${Date.now().toString(36)}`,

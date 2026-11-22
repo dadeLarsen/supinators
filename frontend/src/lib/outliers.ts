@@ -1,9 +1,13 @@
 import type { OutlierResult, RankedOutlier } from '../types'
 
-/** Sorts by deviation score and attaches each pitcher's overall rank. */
+/** Sorts by supination (cut) score and attaches each pitcher's overall rank. */
 export function rankOutliers(results: OutlierResult[]): RankedOutlier[] {
   return [...results]
-    .sort((a, b) => b.deviationScore - a.deviationScore)
+    .sort(
+      (a, b) =>
+        b.supinationScore - a.supinationScore ||
+        b.deviationScore - a.deviationScore,
+    )
     .map((result, index) => ({ ...result, rank: index + 1 }))
 }
 

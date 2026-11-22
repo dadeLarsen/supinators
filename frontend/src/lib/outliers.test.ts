@@ -8,11 +8,11 @@ import {
 import { makeOutlier } from '../test/fixtures'
 
 describe('rankOutliers', () => {
-  it('sorts by deviation score descending and assigns ranks', () => {
+  it('sorts by supination score descending and assigns ranks', () => {
     const input = [
-      makeOutlier('Low', { deviationScore: 1 }),
-      makeOutlier('High', { deviationScore: 9 }),
-      makeOutlier('Middle', { deviationScore: 4 }),
+      makeOutlier('Low', { supinationScore: -1 }),
+      makeOutlier('High', { supinationScore: 9 }),
+      makeOutlier('Middle', { supinationScore: 4 }),
     ]
 
     const ranked = rankOutliers(input)

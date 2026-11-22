@@ -7,9 +7,11 @@ import type { OutlierResult } from '../src/types.ts'
 const sample: OutlierResult[] = [
   {
     pitcherName: 'Nance, Tommy',
+    pitchingHand: 'R',
     armSlotCategory: 'High 3/4 Slot',
     actualMovement: { horizBreak: 15, inducedVertBreak: 11.16 },
     slotAverageMovement: { horizBreak: 5.532, inducedVertBreak: 16.7378 },
+    supinationScore: 4.25,
     deviationScore: 16.8513,
     mlAnomalyScore: 0.5335,
   },
@@ -84,6 +86,53 @@ test('named-stage paths still match because the stage prefix is allowed', async 
   })
 
   assert.equal(response.statusCode, 200)
+})
+
+test('?hand=L filters results to left-handed pitchers', async () => {
+  const lefty: OutlierResult = {
+    ...sample[0],
+    pitcherName: 'Sale, Chris',
+    pitchingHand: 'L',
+  }
+  const { handler } = makeHandler(async () => [...sample, lefty])
+
+  const response = await handler({
+    rawPath: '/outliers',
+    rawQueryString: 'hand=L',
+    requestContext: { http: { method: 'GET' } },
+  })
+
+  assert.equal(response.statusCode, 200)
+  assert.deepEqual(JSON.parse(response.body), [lefty])
+})
+
+test('parsed queryStringParameters also filters by hand and logs it', async () => {
+  const { handler, entries } = makeHandler()
+
+  const response = await handler({
+    rawPath: '/outliers',
+    queryStringParameters: { hand: 'r' },
+    requestContext: { http: { method: 'GET' } },
+  })
+
+  assert.equal(response.statusCode, 200)
+  assert.deepEqual(JSON.parse(response.body), sample)
+
+  const requestLog = entries.find((entry) => entry.message === 'http.request')
+  assert.equal(requestLog?.fields.hand, 'R')
+})
+
+test('an invalid hand filter returns 400', async () => {
+  const { handler } = makeHandler()
+
+  const response = await handler({
+    rawPath: '/outliers',
+    rawQueryString: 'hand=X',
+    requestContext: { http: { method: 'GET' } },
+  })
+
+  assert.equal(response.statusCode, 400)
+  assert.match(String(JSON.parse(response.body).message), /hand=R/)
 })
 
 test('CORS echoes an allowed origin', async () => {

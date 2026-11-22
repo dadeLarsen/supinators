@@ -9,6 +9,7 @@
   },
   "scripts": {
     "dev:api": "node src/dev-server.ts",
+    "refresh:data": "node ../scripts/refresh-statcast.mjs",
     "test": "LOG_LEVEL=error node --test test/*.test.ts",
     "test:watch": "LOG_LEVEL=error node --test --watch test/*.test.ts",
     "typecheck": "tsc --noEmit"

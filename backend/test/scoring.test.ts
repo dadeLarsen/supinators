@@ -22,12 +22,12 @@ test('computeOutliers reproduces the demo fixture exactly', async () => {
   assert.deepEqual(results, fixture)
 })
 
-test('results are ranked by deviation score descending', async () => {
+test('results are ranked by supination score descending', async () => {
   const results = await loadOutliers()
 
   assert.ok(results.length > 0)
   for (let i = 1; i < results.length; i += 1) {
-    assert.ok(results[i - 1].deviationScore >= results[i].deviationScore)
+    assert.ok(results[i - 1].supinationScore >= results[i].supinationScore)
   }
 })
 
@@ -54,28 +54,64 @@ test('parseCsv handles BOM, quoted commas, and escaped quotes', () => {
 test('computeOutliers rejects a CSV without the required columns', () => {
   assert.throws(
     () => computeOutliers('player_name,velocity\nNance, Tommy,95\n'),
-    /Missing required column: api_break_x_arm/,
+    /Missing required column: p_throws/,
   )
 })
 
 test('missing values are dropped instead of being coerced to 0', () => {
   const results = computeOutliers(
-    'player_name,api_break_x_arm,api_break_z_induced,arm_angle\n' +
-      '"Nance, Tommy",0.5,1.2,50\n' +
-      '"Empty, Pitcher",,,40\n',
+    'player_name,p_throws,api_break_x_arm,api_break_z_induced,arm_angle\n' +
+      '"Nance, Tommy",R,0.5,1.2,50\n' +
+      '"Sale, Chris",X,0.5,1.2,50\n' +
+      '"Empty, Pitcher",R,,,40\n',
   )
 
   assert.equal(results.length, 1)
   assert.equal(results[0].pitcherName, 'Nance, Tommy')
+  assert.equal(results[0].pitchingHand, 'R')
 })
 
 test('computeOutliers rejects a CSV without usable rows', () => {
   assert.throws(
     () =>
       computeOutliers(
-        'player_name,api_break_x_arm,api_break_z_induced,arm_angle\n' +
-          '"Nance, Tommy",,,,\n',
+        'player_name,p_throws,api_break_x_arm,api_break_z_induced,arm_angle\n' +
+          '"Nance, Tommy",R,,,,\n',
       ),
     /no usable pitch rows/,
   )
+})
+
+test('peer averages and anomaly scores are computed within each throwing hand', () => {
+  const results = computeOutliers(
+    [
+      'player_name,p_throws,api_break_x_arm,api_break_z_induced,arm_angle',
+      '"Righty One",R,0.2,1.0,40',
+      '"Righty Two",R,0.4,1.2,40',
+      '"Lefty One",L,0.8,1.6,40',
+      '"Lefty Two",L,1.0,1.8,40',
+    ].join('\n'),
+  )
+
+  assert.equal(results.length, 4)
+  assert.deepEqual(
+    results.map((result) => result.pitchingHand).sort(),
+    ['L', 'L', 'R', 'R'],
+  )
+
+  const righty = results.find((result) => result.pitcherName === 'Righty One')
+  const lefty = results.find((result) => result.pitcherName === 'Lefty One')
+
+  assert.ok(righty)
+  assert.ok(lefty)
+  // 12 inches per foot: righties average 0.3 * 12, lefties average 0.9 * 12.
+  assert.equal(righty.slotAverageMovement.horizBreak, 3.6)
+  assert.equal(lefty.slotAverageMovement.horizBreak, 10.8)
+  // Both are 1.2 inches closer to 0 than their own peer average.
+  assert.equal(righty.supinationScore, 1.2)
+  assert.equal(lefty.supinationScore, 1.2)
+
+  const runHeavy = results.find((result) => result.pitcherName === 'Righty Two')
+  assert.ok(runHeavy)
+  assert.equal(runHeavy.supinationScore, -1.2)
 })

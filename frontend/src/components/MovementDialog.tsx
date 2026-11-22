@@ -44,9 +44,14 @@ export function MovementDialog({ result, onClose }: MovementDialogProps) {
             <div>
               <p className="dialog-eyebrow">Pitch movement comparison</p>
               <h2 id="movement-dialog-title">{result.pitcherName}</h2>
-              <span className="slot-badge">
-                {result.armSlotCategory ?? 'Arm slot unavailable'}
-              </span>
+              <div className="dialog-badges">
+                <span className="slot-badge">
+                  {result.pitchingHand === 'L' ? 'LHP' : 'RHP'}
+                </span>
+                <span className="slot-badge">
+                  {result.armSlotCategory ?? 'Arm slot unavailable'}
+                </span>
+              </div>
             </div>
             <button
               type="button"
@@ -61,6 +66,13 @@ export function MovementDialog({ result, onClose }: MovementDialogProps) {
           <MovementChart result={result} />
 
           <div className="dialog-details">
+            <div className="score-card">
+              <span className="score-card__label">Cut score</span>
+              <strong className="score-card__value">
+                {formatInches(result.supinationScore)}
+              </strong>
+              <span className="score-card__hint">vs same-hand peers</span>
+            </div>
             <div className="score-card">
               <span className="score-card__label">Deviation score</span>
               <strong className="score-card__value">
@@ -102,9 +114,11 @@ export function MovementDialog({ result, onClose }: MovementDialogProps) {
 
           <p className="dialog-note">
             The deviation score is the geometric distance between this pitcher&apos;s
-            four-seam movement and the average for their arm-slot group, scaled by an
-            Isolation Forest anomaly score. Higher scores indicate a more unusual
-            fastball profile relative to peers.
+            four-seam movement and the average for their throwing-hand and arm-slot
+            group, scaled by an Isolation Forest anomaly score for pitchers who throw
+            with the same hand. Higher scores indicate a more unusual fastball profile
+            relative to peers. Cut score is how much closer to 0 this pitcher's
+            horizontal break is than the peer average — higher means more supination.
           </p>
         </div>
       )}

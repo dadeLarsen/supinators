@@ -14,11 +14,13 @@ import {
   type LogFields,
   type LogLevel,
 } from './logging.ts'
-import type { OutlierResult } from './types.ts'
+import type { OutlierResult, PitchingHand } from './types.ts'
 
 interface ApiEvent {
   rawPath?: string
   path?: string
+  rawQueryString?: string
+  queryStringParameters?: Record<string, string | undefined>
   headers?: Record<string, string | undefined>
   requestContext?: {
     requestId?: string
@@ -86,6 +88,23 @@ function header(event: ApiEvent, name: string): string | undefined {
   return match === undefined ? undefined : headers[match]
 }
 
+/**
+ * `?hand=R` / `?hand=L` narrows the response to one throwing hand. API Gateway
+ * v2 sends `rawQueryString`; Function URLs and tests may use the parsed map.
+ */
+function requestedHand(event: ApiEvent): PitchingHand | undefined | 'invalid' {
+  const fromMap = event.queryStringParameters?.hand
+  const raw =
+    fromMap ??
+    new URLSearchParams(event.rawQueryString ?? '').get('hand') ??
+    undefined
+
+  if (raw === undefined) return undefined
+  const hand = raw.trim().toUpperCase()
+  if (hand === 'R' || hand === 'L') return hand
+  return 'invalid'
+}
+
 export function createHandler(options: HandlerOptions) {
   const allowedOrigins = options.allowedOrigins ?? parseOrigins(process.env.ALLOWED_ORIGINS)
   const log = options.logger ?? logger
@@ -100,6 +119,7 @@ export function createHandler(options: HandlerOptions) {
     const path = requestPath(event)
     const origin = header(event, 'origin')
     const originAllowed = origin !== undefined && allowedOrigins.includes(origin)
+    const hand = requestedHand(event)
 
     const requestFields: LogFields = {
       requestId: event.requestContext?.requestId,
@@ -112,6 +132,9 @@ export function createHandler(options: HandlerOptions) {
     if (origin !== undefined) {
       requestFields.origin = origin
       requestFields.originAllowed = originAllowed
+    }
+    if (hand !== undefined && hand !== 'invalid') {
+      requestFields.hand = hand
     }
 
     const headers: Record<string, string> = {
@@ -164,9 +187,15 @@ export function createHandler(options: HandlerOptions) {
       return finish(404, JSON.stringify({ message: 'Not found.' }))
     }
 
+    if (hand === 'invalid') {
+      return finish(400, JSON.stringify({ message: 'Invalid hand filter. Use ?hand=R or ?hand=L.' }))
+    }
+
     try {
       const results = await options.loadOutliers()
-      return finish(200, JSON.stringify(results))
+      const filtered =
+        hand === undefined ? results : results.filter((result) => result.pitchingHand === hand)
+      return finish(200, JSON.stringify(filtered))
     } catch (error: unknown) {
       log.error('outliers.compute_failed', {
         ...requestFields,

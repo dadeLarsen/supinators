@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react'
 import { CloseIcon, SearchIcon, SortIcon } from './icons'
-import { formatScore, searchKey } from '../lib/outliers'
+import { formatInches, formatScore, searchKey } from '../lib/outliers'
 import type { RankedOutlier } from '../types'
 
 type SortKey =
   | 'rank'
   | 'pitcherName'
+  | 'pitchingHand'
   | 'armSlotCategory'
+  | 'supinationScore'
   | 'deviationScore'
   | 'mlAnomalyScore'
 type SortDirection = 'asc' | 'desc'
@@ -25,19 +27,25 @@ interface Column {
 const COLUMNS: Column[] = [
   { key: 'rank', label: 'Rank', className: 'col-rank' },
   { key: 'pitcherName', label: 'Pitcher', className: 'col-pitcher' },
+  { key: 'pitchingHand', label: 'Hand', className: 'col-hand' },
   { key: 'armSlotCategory', label: 'Arm Slot', className: 'col-slot' },
+  { key: 'supinationScore', label: 'Cut', className: 'col-number' },
   { key: 'deviationScore', label: 'Deviation Score', className: 'col-number' },
   { key: 'mlAnomalyScore', label: 'ML Anomaly Score', className: 'col-number' },
 ]
 
-const DEFAULT_SORT: SortState = { key: 'deviationScore', direction: 'desc' }
+const DEFAULT_SORT: SortState = { key: 'supinationScore', direction: 'desc' }
 
 function compareOutliers(a: RankedOutlier, b: RankedOutlier, key: SortKey) {
   switch (key) {
     case 'pitcherName':
       return a.pitcherName.localeCompare(b.pitcherName)
+    case 'pitchingHand':
+      return a.pitchingHand.localeCompare(b.pitchingHand)
     case 'armSlotCategory':
       return (a.armSlotCategory ?? '').localeCompare(b.armSlotCategory ?? '')
+    case 'supinationScore':
+      return a.supinationScore - b.supinationScore
     case 'rank':
       return a.rank - b.rank
     case 'deviationScore':
@@ -67,6 +75,7 @@ export function PitcherTable({
       ? results.filter(
           (result) =>
             searchKey(result.pitcherName).includes(term) ||
+            searchKey(result.pitchingHand === 'L' ? 'LHP' : 'RHP').includes(term) ||
             searchKey(result.armSlotCategory ?? '').includes(term),
         )
       : results
@@ -85,7 +94,10 @@ export function PitcherTable({
           direction: current.direction === 'asc' ? 'desc' : 'asc',
         }
       }
-      const startsAscending = key === 'pitcherName' || key === 'armSlotCategory'
+      const startsAscending =
+        key === 'pitcherName' ||
+        key === 'pitchingHand' ||
+        key === 'armSlotCategory'
       return { key, direction: startsAscending ? 'asc' : 'desc' }
     })
   }
@@ -107,13 +119,13 @@ export function PitcherTable({
         <div className="search-field">
           <SearchIcon className="search-field__icon" />
           <label htmlFor="pitcher-search" className="sr-only">
-            Search pitchers by name or arm slot
+            Search pitchers by name, throwing hand, or arm slot
           </label>
           <input
             id="pitcher-search"
             type="search"
             className="search-field__input"
-            placeholder="Search pitchers or arm slots"
+            placeholder="Search pitchers, RHP/LHP, or slots"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
           />
@@ -198,10 +210,22 @@ export function PitcherTable({
                   <td className="col-pitcher">
                     <span className="pitcher-name">{result.pitcherName}</span>
                   </td>
+                  <td className="col-hand">
+                    <span className="hand-pill">
+                      {result.pitchingHand === 'L' ? 'LHP' : 'RHP'}
+                    </span>
+                  </td>
                   <td className="col-slot">
                     <span className="slot-pill">
                       {result.armSlotCategory ?? 'Unknown'}
                     </span>
+                  </td>
+                  <td
+                    className={`col-number col-cut${
+                      result.supinationScore > 0 ? ' col-cut--positive' : ''
+                    }`}
+                  >
+                    {formatInches(result.supinationScore)}
                   </td>
                   <td className="col-number">
                     {formatScore(result.deviationScore)}

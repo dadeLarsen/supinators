@@ -2,8 +2,9 @@
 
 A React + TypeScript port of the JavaFX Baseball Analytics final project. Supinators
 ranks four-seam fastball movement outliers by comparing each pitcher against other
-pitchers in the same arm-slot bucket, then opens a movement scatter plot for the
-selected pitcher.
+pitchers who throw with the same hand and share an arm-slot bucket, ranks them by how
+much more they cut the ball than their peers, then opens a movement scatter plot for
+the selected pitcher.
 
 The AWS backend (S3 + Lambda) will be added in phases. Until then, the frontend runs
 against a demo dataset generated from real 2026 Statcast data, or against the local
@@ -42,8 +43,9 @@ Vite starts on `http://localhost:5173`.
 ```bash
 cd backend
 npm install
-npm run dev:api    # GET http://127.0.0.1:3000/outliers
+npm run dev:api       # GET http://127.0.0.1:3000/outliers
 npm test
+npm run refresh:data  # re-download the Savant CSV with both throwing hands
 ```
 
 The API writes one JSON log line per event to stdout; use `LOG_LEVEL=debug
@@ -57,22 +59,28 @@ and the S3/API Gateway work that remains.
 
 The frontend calls `GET {VITE_API_BASE_URL}/outliers` when `VITE_API_BASE_URL` is set.
 With no value (the default), it loads `public/data/outliers.json`, a demo fixture
-generated from 2026 Baseball Savant Statcast four-seam fastball data.
+generated from 2026 Baseball Savant Statcast four-seam fastball data. The CSV and demo
+fixture include both right- and left-handed pitchers; peer averages and anomaly scores
+are computed within each throwing hand. The default ranking is the cut (supination)
+score — how much closer to 0 a pitcher's horizontal break is than their hand/slot peers.
 
 ```bash
 # frontend/.env.local
 VITE_API_BASE_URL=http://localhost:3000
 ```
 
-The expected response is an array of `OutlierResult` objects:
+The expected response is an array of `OutlierResult` objects. Add `?hand=R` or
+`?hand=L` to narrow it to one throwing hand:
 
 ```json
 [
   {
     "pitcherName": "Nance, Tommy",
+    "pitchingHand": "R",
     "armSlotCategory": "High 3/4 Slot",
     "actualMovement": { "horizBreak": 15, "inducedVertBreak": 11.16 },
     "slotAverageMovement": { "horizBreak": 5.532, "inducedVertBreak": 16.7378 },
+    "supinationScore": -9.468,
     "deviationScore": 16.8513,
     "mlAnomalyScore": 0.5335
   }

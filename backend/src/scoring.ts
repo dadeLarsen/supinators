@@ -2,16 +2,19 @@
  * Server-side port of the Java OutlierEngine, matching
  * `frontend/scripts/generate-sample-data.mjs` step for step:
  *
- *   1. Group pitches by pitcher and average horizontal break, induced vertical
- *      break, and arm slot (break values converted from feet to inches).
+ *   1. Group pitches by pitcher and throwing hand and average horizontal break,
+ *      induced vertical break, and arm slot (feet converted to inches).
  *   2. Classify each pitcher into an arm-slot bucket.
- *   3. Compute the average movement profile within each bucket.
- *   4. Score each pitcher with an Isolation Forest over
+ *   3. Compute average movement per (throwing hand, arm slot) bucket, so righties
+ *      are only ever compared with righties and lefties with lefties.
+ *   4. Fit one Isolation Forest per throwing hand over
  *      [horizontal break, induced vertical break, arm slot].
  *   5. Combine geometric deviation from the slot average with the ML score.
+ *   6. Score "cut" as peer-average horizontal break minus actual horizontal
+ *      break; positive means closer to 0 (more supination) than peers.
  */
 import { indexColumns, parseCsv } from './csv.ts'
-import type { OutlierResult, PitchAggregate } from './types.ts'
+import type { OutlierResult, PitchAggregate, PitchingHand } from './types.ts'
 
 const FEET_TO_INCHES = 12
 const TREE_COUNT = 100
@@ -20,6 +23,7 @@ const RANDOM_SEED = 42
 
 const REQUIRED_COLUMNS = [
   'player_name',
+  'p_throws',
   'api_break_x_arm',
   'api_break_z_induced',
   'arm_angle',
@@ -47,6 +51,14 @@ export function classifyArmSlot(avgArmSlot: number): string {
   if (avgArmSlot <= 45) return 'Mid Slot'
   if (avgArmSlot <= 55) return 'High 3/4 Slot'
   return 'Extreme Over-the-Top'
+}
+
+/** Accepts Statcast's `R`/`L` plus the spelled-out forms, case-insensitively. */
+export function parsePitchingHand(value: string | undefined): PitchingHand | undefined {
+  const hand = value?.trim().toUpperCase()
+  if (hand === 'R' || hand === 'RIGHT') return 'R'
+  if (hand === 'L' || hand === 'LEFT') return 'L'
+  return undefined
 }
 
 function harmonic(number: number): number {
@@ -161,6 +173,7 @@ export function readPitchAggregates(csv: string): PitchAggregate[] {
   const aggregates = new Map<string, {
     pitcherName: string
     pitchCount: number
+    pitchingHand: PitchingHand
     horizBreakSum: number
     vertBreakSum: number
     armSlotSum: number
@@ -168,17 +181,15 @@ export function readPitchAggregates(csv: string): PitchAggregate[] {
 
   for (const record of records) {
     const name = record[index.player_name]?.trim()
+    const hand = parsePitchingHand(record[index.p_throws])
     const rawHorizBreak = record[index.api_break_x_arm]?.trim()
     const rawVertBreak = record[index.api_break_z_induced]?.trim()
     const rawArmSlot = record[index.arm_angle]?.trim()
 
     // Missing values are skipped rather than coerced to 0 by `Number('')`.
-    if (
-      !name ||
-      !rawHorizBreak ||
-      !rawVertBreak ||
-      !rawArmSlot
-    ) {
+    // An unrecognized p_throws is skipped too: guessing a peer group from arm
+    // angle would put sidearm righties in the left-handed bucket.
+    if (!name || hand === undefined || !rawHorizBreak || !rawVertBreak || !rawArmSlot) {
       continue
     }
 
@@ -194,15 +205,18 @@ export function readPitchAggregates(csv: string): PitchAggregate[] {
       continue
     }
 
-    const existing = aggregates.get(name)
+    // Keep a same-named righty and lefty as separate pitchers.
+    const key = `${hand}\u0000${name}`
+    const existing = aggregates.get(key)
     if (existing) {
       existing.pitchCount += 1
       existing.horizBreakSum += horizBreak * FEET_TO_INCHES
       existing.vertBreakSum += vertBreak * FEET_TO_INCHES
       existing.armSlotSum += armSlot
     } else {
-      aggregates.set(name, {
+      aggregates.set(key, {
         pitcherName: name,
+        pitchingHand: hand,
         pitchCount: 1,
         horizBreakSum: horizBreak * FEET_TO_INCHES,
         vertBreakSum: vertBreak * FEET_TO_INCHES,
@@ -213,6 +227,7 @@ export function readPitchAggregates(csv: string): PitchAggregate[] {
 
   return [...aggregates.values()].map((aggregate) => ({
     pitcherName: aggregate.pitcherName,
+    pitchingHand: aggregate.pitchingHand,
     pitchCount: aggregate.pitchCount,
     horizBreak: aggregate.horizBreakSum / aggregate.pitchCount,
     inducedVertBreak: aggregate.vertBreakSum / aggregate.pitchCount,
@@ -237,37 +252,51 @@ export function computeOutliers(csv: string): OutlierResult[] {
     armSlotCategory: classifyArmSlot(pitcher.armSlot),
   }))
 
+  // Righties and lefties never share a peer group or an anomaly baseline.
+  const bucketKey = (hand: PitchingHand, slot: string): string => `${hand}|${slot}`
+
   const slotBuckets = new Map<string, (PitchAggregate & { armSlotCategory: string })[]>()
   for (const pitcher of pitchers) {
-    const bucket = slotBuckets.get(pitcher.armSlotCategory) ?? []
+    const key = bucketKey(pitcher.pitchingHand, pitcher.armSlotCategory)
+    const bucket = slotBuckets.get(key) ?? []
     bucket.push(pitcher)
-    slotBuckets.set(pitcher.armSlotCategory, bucket)
+    slotBuckets.set(key, bucket)
   }
 
   const slotAverages = new Map<string, { horizBreak: number; inducedVertBreak: number }>()
-  for (const [category, bucket] of slotBuckets) {
+  for (const [key, bucket] of slotBuckets) {
     const horizBreak =
       bucket.reduce((sum, pitcher) => sum + pitcher.horizBreak, 0) / bucket.length
     const inducedVertBreak =
       bucket.reduce((sum, pitcher) => sum + pitcher.inducedVertBreak, 0) /
       bucket.length
-    slotAverages.set(category, { horizBreak, inducedVertBreak })
+    slotAverages.set(key, { horizBreak, inducedVertBreak })
   }
 
-  const forest = fitIsolationForest(
-    pitchers.map((pitcher) => [
-      pitcher.horizBreak,
-      pitcher.inducedVertBreak,
-      pitcher.armSlot,
-    ]),
-  )
+  const forests = new Map<PitchingHand, IsolationForest>()
+  for (const hand of new Set(pitchers.map((pitcher) => pitcher.pitchingHand))) {
+    forests.set(
+      hand,
+      fitIsolationForest(
+        pitchers
+          .filter((pitcher) => pitcher.pitchingHand === hand)
+          .map((pitcher) => [
+            pitcher.horizBreak,
+            pitcher.inducedVertBreak,
+            pitcher.armSlot,
+          ]),
+      ),
+    )
+  }
 
   return pitchers
     .map((pitcher) => {
       // Every pitcher was bucketed above, so a missing average is a bug.
-      const slotAverage = slotAverages.get(pitcher.armSlotCategory)
-      if (slotAverage === undefined) {
-        throw new Error(`No slot average for ${pitcher.armSlotCategory}`)
+      const key = bucketKey(pitcher.pitchingHand, pitcher.armSlotCategory)
+      const slotAverage = slotAverages.get(key)
+      const forest = forests.get(pitcher.pitchingHand)
+      if (slotAverage === undefined || forest === undefined) {
+        throw new Error(`No peer group for ${pitcher.pitchingHand} ${pitcher.armSlotCategory}`)
       }
 
       const mlAnomalyScore = forest.score([
@@ -278,9 +307,13 @@ export function computeOutliers(csv: string): OutlierResult[] {
       const horizDelta = pitcher.horizBreak - slotAverage.horizBreak
       const vertDelta = pitcher.inducedVertBreak - slotAverage.inducedVertBreak
       const geometricDeviation = Math.hypot(horizDelta, vertDelta)
+      // Arm-relative break is positive for both hands, so less arm-side run
+      // (a cut fastball) is always a smaller number, regardless of hand.
+      const supinationScore = slotAverage.horizBreak - pitcher.horizBreak
 
       return {
         pitcherName: pitcher.pitcherName,
+        pitchingHand: pitcher.pitchingHand,
         armSlotCategory: pitcher.armSlotCategory,
         actualMovement: {
           horizBreak: round(pitcher.horizBreak),
@@ -290,9 +323,15 @@ export function computeOutliers(csv: string): OutlierResult[] {
           horizBreak: round(slotAverage.horizBreak),
           inducedVertBreak: round(slotAverage.inducedVertBreak),
         },
+        supinationScore: round(supinationScore),
         deviationScore: round(geometricDeviation * (1 + mlAnomalyScore)),
         mlAnomalyScore: round(mlAnomalyScore),
       }
     })
-    .sort((a, b) => b.deviationScore - a.deviationScore)
+    // Supinators first; deviation breaks ties.
+    .sort(
+      (a, b) =>
+        b.supinationScore - a.supinationScore ||
+        b.deviationScore - a.deviationScore,
+    )
 }
