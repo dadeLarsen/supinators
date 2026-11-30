@@ -1,0 +1,80 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Supinators API and static frontend
+
+Resources:
+  SupinatorsApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: '$default'
+
+  OutliersFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: makefile
+    Properties:
+      CodeUri: backend/
+      Handler: index.handler
+      Runtime: nodejs22.x
+      Timeout: 30
+      MemorySize: 512
+      Environment:
+        Variables:
+          STATCAST_CSV: sample-data/four-seam-2026.csv
+          ALLOWED_ORIGINS: !Join
+            - ','
+            - - http://localhost:5173
+              - !GetAtt FrontendBucket.WebsiteURL
+      Policies:
+        - AWSLambdaBasicExecutionRole
+      Events:
+        GetOutliers:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref SupinatorsApi
+            Path: /outliers
+            Method: GET
+            PayloadFormatVersion: '2.0'
+        OptionsOutliers:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref SupinatorsApi
+            Path: /outliers
+            Method: OPTIONS
+            PayloadFormatVersion: '2.0'
+
+  FrontendBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      WebsiteConfiguration:
+        IndexDocument: index.html
+        ErrorDocument: index.html
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: false
+        BlockPublicPolicy: false
+        IgnorePublicAcls: false
+        RestrictPublicBuckets: false
+
+  FrontendBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref FrontendBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: PublicReadForWebsite
+            Effect: Allow
+            Principal: '*'
+            Action: s3:GetObject
+            Resource: !Sub '${FrontendBucket.Arn}/*'
+
+Outputs:
+  ApiUrl:
+    Description: Base URL for the Supinators HTTP API
+    Value: !Sub 'https://${SupinatorsApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/'
+  FrontendBucketName:
+    Description: S3 bucket for the built frontend assets
+    Value: !Ref FrontendBucket
+  FrontendUrl:
+    Description: S3 static website endpoint for the frontend
+    Value: !GetAtt FrontendBucket.WebsiteURL

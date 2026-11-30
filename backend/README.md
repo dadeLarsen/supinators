@@ -3,7 +3,9 @@
 The TypeScript scoring engine and the `GET /outliers` Lambda handler. Scoring is
 complete and runs locally, including righty/lefty peer groups, a cut/supination
 score used as the default ranking, and an optional `?hand=R|L` response filter.
-S3 ingestion and the API Gateway stack are still to come (phases 1 and 3 below).
+AWS SAM defines the Lambda, API Gateway HTTP API, and S3 frontend website. The
+Lambda currently reads the bundled sample CSV; live CSV ingestion from S3 is not
+implemented.
 
 ## Current state
 
@@ -16,13 +18,12 @@ S3 ingestion and the API Gateway stack are still to come (phases 1 and 3 below).
 | `GET /outliers` handler (payload v2.0, CORS, `?hand=R\|L`, errors) | Done (`src/handler.ts`) |
 | Structured JSON request logging | Done (`src/logging.ts`) |
 | Local API server | Done (`src/dev-server.ts`) |
-| Reading the CSV from S3 | Not started (`src/data-source.ts` reads disk) |
-| API Gateway / SAM / CDK stack | Not started |
+| Reading the CSV from S3 | Not started (`src/data-source.ts` reads the packaged sample CSV) |
+| AWS SAM API, Lambda, and frontend bucket | Defined in `../template.yaml` |
 
 ## Run the local API
 
-Node 22.18+ runs the TypeScript directly; there is no build step yet and no runtime
-dependencies.
+Node 22.18+ runs the TypeScript API directly. It has no runtime dependencies.
 
 ```bash
 cd backend
@@ -42,8 +43,8 @@ VITE_API_BASE_URL=http://localhost:3000
 
 `src/data-source.ts` reads `../sample-data/four-seam-2026.csv` by default. Override it
 with `STATCAST_CSV=/path/to/file.csv`. CORS allows `http://localhost:5173` unless
-`ALLOWED_ORIGINS` is set to a comma-separated list. Both values are environment
-variables only for now; Lambda configuration arrives with the infra phase.
+`ALLOWED_ORIGINS` is set to a comma-separated list. SAM sets both variables for the
+packaged Lambda.
 
 The handler accepts `/outliers` and stage-prefixed paths such as `/prod/outliers`, and
 returns a top-level `OutlierResult[]` array. It handles `OPTIONS` preflights itself so
@@ -101,6 +102,25 @@ Set `LOG_LEVEL` to `debug`, `info` (default), `warn`, or `error`:
 LOG_LEVEL=debug npm run dev:api
 ```
 
+## AWS SAM
+
+From the repository root, build the Lambda artifact and start API Gateway locally:
+
+```bash
+sam build
+sam local start-api
+```
+
+This requires Docker. The build bundles the TypeScript handler and includes the sample
+CSV at the same path used by the Lambda configuration. `sam local start-api` exposes
+`GET /outliers` on `http://127.0.0.1:3000`, with the same API Gateway payload-v2 event,
+query filter, and CORS handling as the deployed HTTP API.
+
+`sam deploy --guided` creates the Lambda, `$default` HTTP API stage, and S3 static
+website bucket. Build the frontend with the `ApiUrl` stack output as
+`VITE_API_BASE_URL`, then sync `frontend/dist/` to the `FrontendBucketName` output.
+The bucket is publicly readable for website hosting; its S3 website endpoint is HTTP.
+
 In Lambda this becomes an environment variable on the function. The payload (pitch
 rows, pitcher names, headers) is never logged. Log group retention, metric filters, and
 alarms are still part of Phase 5.
@@ -113,19 +133,16 @@ fields @timestamp, level, message, statusCode, durationMs, requestId
 | stats count() as requests, avg(durationMs) as avgMs, pct(durationMs, 95) as p95Ms by statusCode
 ```
 
-## Target architecture
+## Deployed architecture
 
 ```text
-S3 bucket (raw Statcast CSV)
+React frontend (S3 static website)
         │
         ▼
-AWS Lambda (TypeScript)  ──►  parse CSV, aggregate pitchers, score outliers
+API Gateway HTTP API  ──►  AWS Lambda
         │
         ▼
-Function URL / API Gateway  ──►  GET /outliers
-        │
-        ▼
-React frontend (VITE_API_BASE_URL)
+Packaged sample CSV  ──►  parse, aggregate, score outliers
 ```
 
 ## Phase 1 — Data in S3
@@ -155,7 +172,7 @@ Done locally: everything except reading from S3. `test/scoring.test.ts` asserts
 sample CSV. Swapping `loadCsv` in `src/data-source.ts` for an S3 `GetObject` is the
 remaining piece.
 
-## Phase 3 — API layer (next step)
+## API layer
 
 - Expose `GET /outliers` through a Lambda Function URL or API Gateway; support
   `?hand=R|L` (already implemented in the handler).
@@ -165,13 +182,10 @@ remaining piece.
 - Consider caching (Lambda warmer, API Gateway cache, or CloudFront) since the source
   data changes infrequently.
 
-The handler in `src/handler.ts` is written against API Gateway payload v2.0, so the
-remaining work is a stack that wires an HTTP API (`GET /outliers`) to it. Prefer the
-HTTP API over a REST API here: cheaper, native CORS, and no request/response mapping
-templates. Use the `$default` stage so the base URL is
-`https://<api-id>.execute-api.<region>.amazonaws.com` and `VITE_API_BASE_URL` needs no
-stage suffix. The Lambda needs `STATCAST_BUCKET`/`STATCAST_KEY` once `data-source.ts`
-moves to S3, plus `s3:GetObject` scoped to the raw prefix.
+The handler in `src/handler.ts` is written against API Gateway payload v2.0. The SAM
+template wires it to an HTTP API with a `$default` stage and `GET`/`OPTIONS /outliers`,
+so `VITE_API_BASE_URL` needs no stage suffix. Reading the source CSV from S3 remains a
+separate future change; the current Lambda packages the same sample CSV used locally.
 
 ## Phase 4 — Wire up the frontend
 
@@ -181,10 +195,9 @@ moves to S3, plus `s3:GetObject` scoped to the raw prefix.
 - Decide whether to remove the "Demo data" badge once the API is live (it is driven by
   whether `VITE_API_BASE_URL` is set).
 
-## Phase 5 — Deployment and operations
+## Deployment and operations
 
-- Choose infrastructure as code (AWS SAM or CDK).
-- Add deploy scripts and a GitHub Actions pipeline.
+- Add a GitHub Actions deployment pipeline.
 - Add logging/metrics/alarms for Lambda errors and duration. Structured JSON logging is
   already in place; this phase adds log retention, metric filters, and alarms.
 - Document bucket setup and the data refresh procedure.

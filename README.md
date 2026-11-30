@@ -6,9 +6,9 @@ pitchers who throw with the same hand and share an arm-slot bucket, ranks them b
 much more they cut the ball than their peers, then opens a movement scatter plot for
 the selected pitcher.
 
-The AWS backend (S3 + Lambda) will be added in phases. Until then, the frontend runs
-against a demo dataset generated from real 2026 Statcast data, or against the local
-`GET /outliers` handler in `backend/`.
+The backend runs as a Lambda behind an API Gateway HTTP API, defined in `template.yaml`
+with AWS SAM. The stack also creates an S3 static website bucket for the frontend. The
+frontend can still run against its demo dataset or the local `GET /outliers` handler.
 
 ## Project layout
 
@@ -52,8 +52,37 @@ The API writes one JSON log line per event to stdout; use `LOG_LEVEL=debug
 npm run dev:api` for cache-hit detail, or see `backend/README.md` for the event list.
 
 Then set `VITE_API_BASE_URL=http://localhost:3000` in `frontend/.env.local` to use the
-real handler instead of the demo fixture. See `backend/README.md` for the phase plan
-and the S3/API Gateway work that remains.
+real handler instead of the demo fixture.
+
+## Test and deploy with AWS SAM
+
+Install the AWS SAM CLI and Docker, then from the repository root build and run the
+same Lambda handler locally behind a SAM HTTP API:
+
+```bash
+sam build
+sam local start-api
+```
+
+In another terminal, run the frontend with `VITE_API_BASE_URL=http://127.0.0.1:3000`
+in `frontend/.env.local`. SAM's local API requires Docker and serves
+`http://127.0.0.1:3000/outliers`, including the existing hand filter and CORS behavior.
+
+To create the AWS resources and publish the frontend:
+
+```bash
+sam deploy --guided
+# Use the deployed API URL and bucket name from the stack outputs.
+cd frontend
+VITE_API_BASE_URL=https://<api-id>.execute-api.<region>.amazonaws.com/ npm run build
+aws s3 sync dist/ s3://<frontend-bucket-name>/ --delete
+```
+
+The SAM stack creates the Lambda, HTTP API, and public S3 website bucket. The Lambda
+package includes the current sample Statcast CSV; the frontend bucket serves the built
+React app. This preserves the existing data/API behavior without requiring an S3 data
+reader. The S3 website endpoint is HTTP-only; use CloudFront if HTTPS or a custom domain
+is needed.
 
 ## Data modes
 
@@ -108,7 +137,3 @@ two markers keep the original rust (`#b24a35`) and amber (`#f2a93b`) colors.
 The demo fixture generator (`frontend/scripts/generate-sample-data.mjs`) reproduces the
 Java pipeline in Node, including a small Isolation Forest implementation. Scores may
 differ slightly from Smile's implementation because the forest defaults are not identical.
-
-## Next step
-
-See `backend/README.md` for the phased S3 + Lambda plan.
