@@ -1,0 +1,270 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Supinators - outliers API on Lambda plus a CloudFront-hosted frontend.
+
+Parameters:
+  AllowedOrigins:
+    Type: String
+    Default: http://localhost:5173,https://*.cloudfront.net
+    Description: Comma-separated browser origins allowed by the handler's CORS
+      logic. Supports `*` wildcards; the CloudFront wildcard covers the
+      generated frontend distribution domain.
+  StatcastKey:
+    Type: String
+    Default: raw/statcast/four-seam-2026.csv
+    Description: S3 object key for the Statcast CSV.
+  StatcastSeason:
+    Type: String
+    Default: '2026'
+    Description: Season passed to the Baseball Savant refresh job.
+  RefreshSchedule:
+    Type: String
+    Default: rate(1 day)
+    Description: EventBridge schedule expression for the Statcast ingest Lambda. Use
+      `rate(6 hours)` or a cron expression to refresh more often.
+  LogLevel:
+    Type: String
+    Default: info
+    AllowedValues:
+      - debug
+      - info
+      - warn
+      - error
+  MemorySize:
+    Type: Number
+    Default: 512
+  Timeout:
+    Type: Number
+    Default: 15
+
+Globals:
+  Function:
+    Runtime: nodejs22.x
+    Architectures:
+      - x86_64
+
+Resources:
+  # The CSV lives here. Upload it after the first deploy (see Outputs.UploadCommand).
+  DataBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  # ---------------------------------------------------------------------------
+  # Frontend: private S3 bucket served only through CloudFront (Origin Access
+  # Control). Nothing in the bucket is public.
+  # ---------------------------------------------------------------------------
+  FrontendBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  FrontendOriginAccessControl:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub ${AWS::StackName}-${AWS::Region}-frontend-oac
+        Description: Signs CloudFront requests to the private frontend bucket.
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  FrontendDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: !Sub ${AWS::StackName} frontend
+        HttpVersion: http2and3
+        IPV6Enabled: true
+        DefaultRootObject: index.html
+        PriceClass: PriceClass_100
+        Origins:
+          - Id: FrontendBucketOrigin
+            DomainName: !GetAtt FrontendBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt FrontendOriginAccessControl.Id
+            S3OriginConfig:
+              # OAC (not the legacy Origin Access Identity) signs requests.
+              OriginAccessIdentity: ''
+        DefaultCacheBehavior:
+          TargetOriginId: FrontendBucketOrigin
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods:
+            - GET
+            - HEAD
+            - OPTIONS
+          CachedMethods:
+            - GET
+            - HEAD
+          Compress: true
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6 # Managed-CachingOptimized
+        # The frontend is a single page app: unknown paths fall back to
+        # index.html so deep links load the React app instead of an S3 403.
+        CustomErrorResponses:
+          - ErrorCode: 403
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+          - ErrorCode: 404
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+        ViewerCertificate:
+          CloudFrontDefaultCertificate: true
+
+  FrontendBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref FrontendBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AllowCloudFrontRead
+            Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: s3:GetObject
+            Resource: !Sub ${FrontendBucket.Arn}/*
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${FrontendDistribution}
+
+  OutliersFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      # Makefile build so the bundle gets an explicit CommonJS package.json.
+      # See backend/Makefile and backend/scripts/build-lambda.sh.
+      BuildMethod: makefile
+    Properties:
+      CodeUri: backend/
+      Handler: handler.handler
+      Description: Scores four-seam fastball outliers from the Statcast CSV in S3.
+      MemorySize: !Ref MemorySize
+      Timeout: !Ref Timeout
+      Environment:
+        Variables:
+          STATCAST_BUCKET: !Ref DataBucket
+          STATCAST_KEY: !Ref StatcastKey
+          # Empty in Lambda (the bucket wins); overridden locally by
+          # sam.local.env.json so `sam local` can use the bundled CSV.
+          STATCAST_CSV: ''
+          ALLOWED_ORIGINS: !Ref AllowedOrigins
+          LOG_LEVEL: !Ref LogLevel
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:GetObject
+              Resource: !Sub ${DataBucket.Arn}/${StatcastKey}
+      Events:
+        GetOutliers:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /outliers
+            Method: GET
+        # The handler answers preflights itself so local, Function URL, and
+        # API Gateway requests all use the same CORS rules.
+        OptionsOutliers:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /outliers
+            Method: OPTIONS
+
+  # Downloads the Savant leaderboard and overwrites the CSV object in S3 on a
+  # schedule. Keeping ingest separate from the read path means the API Lambda
+  # stays fast and always reads the current object.
+  RefreshFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: makefile
+    Properties:
+      CodeUri: backend/
+      Handler: refresh-handler.handler
+      Description: Fetches the Statcast four-seam leaderboard and writes it to S3.
+      MemorySize: 512
+      Timeout: 60
+      Environment:
+        Variables:
+          STATCAST_BUCKET: !Ref DataBucket
+          STATCAST_KEY: !Ref StatcastKey
+          STATCAST_SEASON: !Ref StatcastSeason
+          LOG_LEVEL: !Ref LogLevel
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:PutObject
+              Resource: !Sub ${DataBucket.Arn}/${StatcastKey}
+      Events:
+        ScheduledRefresh:
+          Type: Schedule
+          Properties:
+            Schedule: !Ref RefreshSchedule
+            Description: Refresh the Statcast CSV in S3.
+            Enabled: true
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      # No StageName: SAM creates the $default stage, so ApiEndpoint has no
+      # /prod suffix and VITE_API_BASE_URL can point at it directly.
+      Description: Supinators outliers API
+
+Outputs:
+  ApiBaseUrl:
+    Description: API Gateway endpoint; deploy.sh bakes this into VITE_API_BASE_URL.
+    Value: !GetAtt HttpApi.ApiEndpoint
+  OutliersUrl:
+    Description: Deployed GET /outliers endpoint.
+    Value: !Sub ${HttpApi.ApiEndpoint}/outliers
+  FunctionName:
+    Value: !Ref OutliersFunction
+  RefreshFunctionName:
+    Description: Statcast ingest Lambda invoked by the schedule.
+    Value: !Ref RefreshFunction
+  RefreshCommand:
+    Description: Invoke the ingest Lambda immediately.
+    Value: !Sub aws lambda invoke --function-name ${RefreshFunction}
+      /tmp/supinators-refresh.json
+  DataBucketName:
+    Value: !Ref DataBucket
+  StatcastKey:
+    Value: !Ref StatcastKey
+  UploadCommand:
+    Description: Run this once after the first deploy (or after refreshing the CSV).
+    Value: !Sub aws s3 cp sample-data/four-seam-2026.csv s3://${DataBucket}/${StatcastKey}
+  FrontendUrl:
+    Description: CloudFront URL for the frontend.
+    Value: !Sub https://${FrontendDistribution.DomainName}
+  FrontendBucketName:
+    Value: !Ref FrontendBucket
+  FrontendDistributionId:
+    Value: !Ref FrontendDistribution
+  FrontendUploadCommand:
+    Description: Build the frontend, then sync it to the private bucket.
+    Value: !Sub VITE_API_BASE_URL=${HttpApi.ApiEndpoint} npm --prefix frontend run
+      build && aws s3 sync frontend/dist s3://${FrontendBucket}/ --delete
+  FrontendInvalidateCommand:
+    Description: Run after each frontend upload so CloudFront serves the new build.
+    Value: !Sub aws cloudfront create-invalidation --distribution-id
+      ${FrontendDistribution} --paths "/*"

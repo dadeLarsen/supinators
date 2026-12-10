@@ -12,3 +12,4 @@ coverage/
 # Editor / OS
 .DS_Store
 *.local
+.aws-sam/

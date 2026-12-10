@@ -1,7 +1,9 @@
 # Supinators frontend
 
 Vite + React 19 + TypeScript. The app is intentionally backend-agnostic: it reads the
-typed `OutlierResult[]` contract from either the demo fixture or the future Lambda API.
+typed `OutlierResult[]` contract from either the demo fixture or the deployed Lambda API.
+`../scripts/deploy.sh` builds it with the API URL baked in and publishes the output to
+S3 behind CloudFront.
 
 ## Commands
 

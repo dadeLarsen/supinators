@@ -64,6 +64,22 @@ function parseOrigins(value: string | undefined): string[] {
   return origins.length > 0 ? origins : DEFAULT_ORIGINS
 }
 
+/**
+ * Supports exact origins and `*` wildcards, so the deployed stack can allow
+ * every CloudFront domain (`https://*.cloudfront.net`) without knowing the
+ * generated distribution hostname at template time.
+ */
+function originMatches(origin: string, allowedOrigin: string): boolean {
+  if (allowedOrigin === origin) return true
+  if (!allowedOrigin.includes('*')) return false
+
+  const pattern = allowedOrigin
+    .replace(/[.+?^${}()|[\]\\]/g, '\\$&')
+    .replace(/\*/g, '.*')
+
+  return new RegExp(`^${pattern}$`).test(origin)
+}
+
 function requestMethod(event: ApiEvent): string {
   return (event.requestContext?.http?.method ?? 'GET').toUpperCase()
 }
@@ -118,7 +134,9 @@ export function createHandler(options: HandlerOptions) {
     const method = requestMethod(event)
     const path = requestPath(event)
     const origin = header(event, 'origin')
-    const originAllowed = origin !== undefined && allowedOrigins.includes(origin)
+    const originAllowed =
+      origin !== undefined &&
+      allowedOrigins.some((allowedOrigin) => originMatches(origin, allowedOrigin))
     const hand = requestedHand(event)
 
     const requestFields: LogFields = {
@@ -139,6 +157,9 @@ export function createHandler(options: HandlerOptions) {
 
     const headers: Record<string, string> = {
       'content-type': 'application/json',
+      // The CSV is re-read on every request; never let browsers or proxies
+      // serve a stale pitcher list.
+      'cache-control': 'no-store',
     }
 
     if (originAllowed) {

@@ -66,6 +66,7 @@ test('GET /outliers returns the contract as a top-level array', async () => {
 
   assert.equal(response.statusCode, 200)
   assert.equal(response.headers['content-type'], 'application/json')
+  assert.equal(response.headers['cache-control'], 'no-store')
   assert.deepEqual(JSON.parse(response.body), sample)
 
   const requestLog = entries.find((entry) => entry.message === 'http.request')
@@ -162,6 +163,26 @@ test('CORS omits the header for an unknown origin', async () => {
 
   assert.equal(response.statusCode, 200)
   assert.equal(response.headers['access-control-allow-origin'], undefined)
+})
+
+test('CORS wildcards allow CloudFront origins without a fixed domain', async () => {
+  const log = makeLogger()
+  const handler = createHandler({
+    loadOutliers: async () => sample,
+    allowedOrigins: ['http://localhost:5173', 'https://*.cloudfront.net'],
+    logger: log.logger,
+    now: () => 100,
+  })
+  const origin = 'https://d111111abcdef8.cloudfront.net'
+
+  const response = await handler({
+    rawPath: '/outliers',
+    headers: { origin },
+    requestContext: { http: { method: 'GET' } },
+  })
+
+  assert.equal(response.statusCode, 200)
+  assert.equal(response.headers['access-control-allow-origin'], origin)
 })
 
 test('OPTIONS preflight returns 204 with the allowed methods', async () => {

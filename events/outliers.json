@@ -1,0 +1,20 @@
+{
+  "version": "2.0",
+  "routeKey": "GET /outliers",
+  "rawPath": "/outliers",
+  "rawQueryString": "hand=L",
+  "headers": {
+    "accept": "*/*",
+    "host": "127.0.0.1:3000"
+  },
+  "requestContext": {
+    "http": {
+      "method": "GET",
+      "path": "/outliers",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "127.0.0.1"
+    },
+    "requestId": "local-sam-invoke"
+  },
+  "isBase64Encoded": false
+}

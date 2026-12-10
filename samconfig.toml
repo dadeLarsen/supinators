@@ -1,0 +1,19 @@
+version = 0.1
+
+[default.global.parameters]
+stack_name = "supinators"
+
+[default.build.parameters]
+cached = true
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = false
+fail_on_empty_changeset = false
+resolve_s3 = true
+
+# Plain `sam local start-api` uses the offline CSV + no S3 bucket.
+# `make sam-local` passes the same flags explicitly.
+[default.local_start_api.parameters]
+env_vars = "sam.local.env.json"
+port = 3000
